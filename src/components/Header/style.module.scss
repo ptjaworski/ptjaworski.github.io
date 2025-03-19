@@ -1,0 +1,31 @@
+.fix_gap {
+    padding-top: var(--hv-height, 60px);
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    .header_content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: var(--hv-height, 60px);
+    }
+}
+
+.nav {
+    display: flex;
+    a {
+        display: block;
+        text-transform: uppercase;
+        padding: 0.5em;
+        transition: opacity 200ms ease;
+        &:hover {
+            opacity: 0.5;
+        }
+    }
+}
