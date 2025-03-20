@@ -25,7 +25,7 @@ const Index = () => {
         start: "top-=400 center-=200",
         end: "top-=600 center+=200",
         scrub: 2,
-        markers: true,
+        // markers: true,
         onEnter: () => {
           // Fade out all previous blocks
           blocks.forEach((prevBlock, prevIndex) => {
