@@ -5,13 +5,14 @@ import clsx from 'clsx';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/all';
 
-const AnimationBlock: React.FC<{isOpposite?: boolean}> = ({isOpposite}) => {
+const AnimationBlock: React.FC<{ isOpposite?: boolean }> = ({ isOpposite }) => {
   const firstRef = useRef<HTMLDivElement>(null);
   const secRef = useRef<HTMLDivElement>(null);
   const slider = useRef<HTMLDivElement>(null);
   let xPercent = 0;
-  let direction = -1;
+  let direction = 1;
   let animationFrameId: number;
+  let lastTime = performance.now();
 
   useEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
@@ -27,13 +28,16 @@ const AnimationBlock: React.FC<{isOpposite?: boolean}> = ({isOpposite}) => {
       x: '=-300px',
     });
 
-    const playAnimation = () => {
+    const playAnimation = (time: number) => {
+      const deltaTime = (time - lastTime) / 16.67; // Normalize to ~60fps time step (16.67ms per frame)
+      lastTime = time;
+
       if (xPercent <= -100) xPercent = 0;
       if (xPercent > 0) xPercent = -100;
       if (firstRef.current && secRef.current) {
         gsap.set(firstRef.current, { xPercent });
         gsap.set(secRef.current, { xPercent });
-        xPercent += (isOpposite ? 0.024 : 0.012) * direction;
+        xPercent += (isOpposite ? 0.02 : 0.01) * direction * deltaTime; // Adjusted for 60fps
         animationFrameId = requestAnimationFrame(playAnimation);
       }
     };
@@ -42,9 +46,9 @@ const AnimationBlock: React.FC<{isOpposite?: boolean}> = ({isOpposite}) => {
       trigger: slider.current,
       start: 'top bottom',
       end: 'bottom top',
-      onEnter: () => playAnimation(),
+      onEnter: () => animationFrameId = requestAnimationFrame(playAnimation),
       onLeave: () => cancelAnimationFrame(animationFrameId),
-      onEnterBack: () => playAnimation(),
+      onEnterBack: () => animationFrameId = requestAnimationFrame(playAnimation),
       onLeaveBack: () => cancelAnimationFrame(animationFrameId),
     });
 

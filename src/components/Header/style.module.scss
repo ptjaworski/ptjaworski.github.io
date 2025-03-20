@@ -11,6 +11,13 @@
     // -webkit-backdrop-filter: blur(10px);
     background-color: var(--background);
     z-index: 100;
+    // transition: border 300ms ease;
+    // border-bottom: 1px solid rgba(76, 76, 86, 0);
+
+    &.scrolled {
+        border-bottom: 1px solid rgb(42, 42, 47);
+    }
+
     .header_content {
         display: flex;
         align-items: center;
