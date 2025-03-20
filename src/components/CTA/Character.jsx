@@ -1,13 +1,13 @@
 "use client"
-import { motion, MotionValue, useScroll, useTransform } from 'framer-motion'
-import React, { FC, useRef } from 'react'
+import { motion, useScroll, useTransform } from 'framer-motion'
+import React, { useRef } from 'react'
 import style from './style.module.scss';
 
 const Character = ({ value }) => {
   const element = useRef(null);
   const { scrollYProgress } = useScroll({
     target: element,
-    offset: ["start 0.65", "start 0"]
+    offset: ["start 1", "-0.1 0"]
   });
 
   const textContent = React.Children.toArray(value).reduce((acc, node) => {

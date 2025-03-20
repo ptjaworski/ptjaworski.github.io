@@ -18,13 +18,8 @@
     top: 160px;
     pointer-events: none;
 
-    &.GREEN .block {
-        --block-bg: #1b3730;
-        --block-bg-contrast: #2C6354;
-    }
-
     &.RED .block {
-        --block-bg: #382126;
+        --block-bg: #342226;
         --block-bg-contrast: #60333b;
         --button-bg: #452334;
         --button-color: #c98392;
@@ -54,10 +49,10 @@
 
 .block {
     pointer-events: all;
-    --block-bg: #284941;
-    --block-bg-contrast: #2d594d;
+    --block-bg: #1b3730;
+    --block-bg-contrast: #295348;
     --button-bg: #264a41;
-    --button-color: #83cab8;
+    --button-color: #74ada9;
     --block-rad: 1rem;
     --block-rad-sec: 10rem;
     margin-bottom: 2rem;
@@ -145,7 +140,7 @@
                 background-color: var(--button-color);
                 margin-right: 1em;
                 padding: 0.44em 1.2em 0.44em 0.8em;
-                border-radius: 0.8rem;
+                border-radius: 1rem;
                 font-family: var(--fw-500);
                 font-size: 0.9rem;
                 transition: opacity 200ms ease;
