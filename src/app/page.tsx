@@ -4,6 +4,7 @@ import Hero from '@/components/Hero'
 import HeroAnimate from '@/components/HeroAnimate'
 import Projects from '@/components/Projects'
 import CTASection from "@/components/CTA";
+import Footer from "@/components/Footer";
 import { useTranslations } from 'next-intl'
 
 const page = () => {
@@ -23,6 +24,7 @@ const page = () => {
       <HeroAnimate/>
       <Projects />
       <CTASection/>
+      <Footer/>
     </div>
   )
 }

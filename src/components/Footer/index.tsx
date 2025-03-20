@@ -1,8 +1,16 @@
 import React from 'react'
+import style from './style.module.scss';
+import clsx from 'clsx';
 
 const index = () => {
   return (
-    <div>index</div>
+    <footer className={clsx(style.footer, "content_wrapper")}>
+      <span>©MMXXV Patryk Jaworski</span>
+      <nav className={style.nav}>
+            <a href="https://github.com/gerwld" target="_blank">Github</a>
+            <a href="https://github.com/gerwld" target="_blank">LinkedIn</a>
+          </nav>
+    </footer>
   )
 }
 
