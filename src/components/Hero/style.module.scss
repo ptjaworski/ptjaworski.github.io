@@ -1,0 +1,41 @@
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    height: 60vh;
+    min-height: 600px;
+}
+
+.text {
+    font-size: 1.28rem;
+    font-family: var(--fw-300);
+    line-height: 1.8em;
+    max-width: 1040px;
+    .first_word {
+        display: block;
+        font-size: 3.4rem;
+        font-weight: 600;
+        font-family: var(--fw-600);
+        line-height: 1.4em;
+        margin-bottom: 0.2em;
+    }
+    a {
+        display: inline-block;
+        position: relative;
+        &::before {
+            content: '';
+            position: absolute;
+            bottom: 2px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: rgb(255, 255, 255);
+            opacity: 0.3;
+            transition: 300ms ease;
+        }
+        &:hover::before {
+            opacity: 0.8;
+            height: 4px;
+        }
+    }
+}

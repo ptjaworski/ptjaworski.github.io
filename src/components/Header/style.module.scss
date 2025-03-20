@@ -9,6 +9,7 @@
     width: 100%;
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
+    z-index: 100;
     .header_content {
         display: flex;
         align-items: center;
@@ -19,6 +20,7 @@
 
 .nav {
     display: flex;
+    font-family: var(--fw-400);
     a {
         display: block;
         text-transform: uppercase;
@@ -27,5 +29,6 @@
         &:hover {
             opacity: 0.5;
         }
+        font-size: 0.98rem;
     }
 }
