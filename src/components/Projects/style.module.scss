@@ -174,12 +174,18 @@
         border: 1.5px solid #fff;
         padding: 0.5rem 1rem;
         border-radius: 50px;
-        font-size: 1.05rem;
-        line-height: 1.05rem;
+        font-size: 1.2rem;
+        line-height: 100%;
         margin-left: 1.5em;
         min-height: 48px;
+        span {
+            display: block;
+            margin-bottom: 0.1em;
+            margin-left: 0.4em;
+        }
         svg {
-            margin-left: 1em;
+            margin-left: 0.88em;
+            height: 0.78em;
         }
     }
 }

@@ -25,6 +25,7 @@
         display: block;
         text-transform: uppercase;
         padding: 0.5em;
+        margin-left: 1em;
         transition: opacity 200ms ease;
         &:hover {
             opacity: 0.5;

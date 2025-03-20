@@ -3,6 +3,7 @@ import React, { useEffect } from 'react'
 import Hero from '@/components/Hero'
 import HeroAnimate from '@/components/HeroAnimate'
 import Projects from '@/components/Projects'
+import CTASection from "@/components/CTA";
 import { useTranslations } from 'next-intl'
 
 const page = () => {
@@ -21,6 +22,7 @@ const page = () => {
       <Hero />
       <HeroAnimate/>
       <Projects />
+      <CTASection/>
     </div>
   )
 }
