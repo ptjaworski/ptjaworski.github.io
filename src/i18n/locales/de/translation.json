@@ -1,0 +1,119 @@
+{
+   "main": {
+      "view-more": "Mehr auf GitHub anzeigen",
+      "theme": {
+         "light": "Auf Hellmodus umschalten",
+         "dark": "Auf Dunkelmodus umschalten"
+      }
+   },
+   "notifications": {
+      "email-copied": "In die Zwischenablage kopiert",
+      "email-client": "Öffne E-Mail-Client",
+      "email-ns": "Dieser Browser unterstützt dies noch nicht."
+   },
+   "hero": {
+      "title": "Frontend-Entwickler, web enthusiast",
+      "desc": "Hallo. Ich bin Patrick, ein Frontend- und Mobile-Entwickler mit 3 Jahren kommerzieller Erfahrung. Ich spezialisiere mich auf die Erstellung moderner, responsiver Websites, Browser-Erweiterungen, progressiver Webanwendungen, mobiler Apps, die Optimierung von Client-Code und vieles mehr. Ich schreibe gerne Code von Grund auf, kann aber auch HTML, CSS und JS bereitstellen, die in ein modernes Webframework eingebettet sind. Dank eines bewährten Softwareentwicklungsprozesses entwickle ich hochwertige Produkte.",
+      "email-lable": "Kontakt-E-Mail",
+      "email-client": "In E-Mail-Client öffnen",
+      "email-copy": "In die Zwischenablage kopieren",
+      "subtitle": "Folge mir"
+   },
+   "skills": {
+      "title": "Fähigkeiten"
+   },
+   "projects": {
+      "title": "Persönliche Projekte",
+      "sort_by": "Sortieren nach:",
+      "featured": "Hervorgehoben",
+      "date_new": "Datum (neueste zuerst)",
+      "date_old": "Datum (älteste zuerst)",
+      "github": "GitHub-Sterne",
+      "navigation": {
+         "live": "Live-Vorschau",
+         "source": "Quelle ansehen"
+      },
+      "items": {
+         "dbbetb-e46b8r8b54e3f": {
+            "title": "IGPlus",
+            "desc": "Eine Instagram-Erweiterung, die es Benutzern ermöglicht, Reels, Stories, Empfehlungen, Vanity Metrics zu deaktivieren und Themen, Schriftarten und mehr anzupassen. Hat ~10.000 aktive Nutzer auf allen Plattformen."
+         },
+         "db64-be4dbf8r8b54e3f": {
+            "title": "GPT 3.5 / 4 Automatisierungs-CLI-Tool",
+            "desc": "Ein Tool zur automatisierten Generierung von Beiträgen mit GPT 3.5 / 4. Es bietet das Kombinieren von Beitragsabschnitten, Beitragsvalidierungen, Paraphrasierungen für jeden Abschnitt / zufällige Zeichenfolgen (um Plagiate und KI-Erkennung zu vermeiden), relative Bildsuche über die Unsplash API und mehrere OpenAI-Konten."
+         },
+         "db64-betnrwnrt45v4gn": {
+            "title": "LichessHelper",
+            "desc": "Erweiterung für Lichess, die neue Themen, Figuren, Bretter, Schriftarten und Funktionen wie das Deaktivieren von Pop-ups, ein modernes Layout, Koordinaten auf jedem Feld und vieles mehr hinzufügt. Verfügbar für Google Chrome, Firefox und MS Edge."
+         },
+         "db64-be46bmyr8b54egf": {
+            "title": "ChessHelper für Chess.com",
+            "desc": "Hat fast die gleichen Funktionen wie LichessHelper, aber für Chess.com. Hat ~4.500 aktive Nutzer auf allen Plattformen. Die meisten Figuren und Bretter wurden von mir erstellt, andere stammen aus dem Internet unter GNU/CC0-Lizenzen."
+         },
+         "db64-be46b8rht53f": {
+            "title": "Parallax-Galerie",
+            "desc": "Galerieprojekt mit einem flüssigen Parallax-Effekt. Leichtgewichtig und effizient, umfasst nur ~100 Codezeilen."
+         },
+         "db64-rt46b8r8b543f": {
+            "title": "SpoPlus für Spotify",
+            "desc": "Fügt der Web-Version von Spotify Anpassungs- und Personalisierungsoptionen hinzu, wie z. B. neue Themen, Schriftarten, das Ausblenden von Pop-ups und mehr. Hat ~12.000 aktive Nutzer auf allen Plattformen."
+         },
+         "db64-betnrgn-ntrt44v4gn": {
+            "title": "Schach im Browser",
+            "desc": "Schachspiel im Browser. Entwickelt mit OOP und TypeScript, mit mobiler Unterstützung. Derzeit implementierte Funktionen umfassen das Schlagen von Figuren, Hauptbewegungsregeln und en passant. In Arbeit sind kurze und lange Rochade, Schach, Schachmatt, Abstand zwischen Königen und mehr."
+         },
+         "db64-be46b8r8b54e3f": {
+            "title": "TrainingPeaks",
+            "desc": "Persönliches Trainings-PWA mit drei Hauptressourcen – Pläne, tägliche Gefühle und Workouts. Jeder Abschnitt ist anpassbar und ermöglicht es Benutzern, Trainingseinheiten einfach von einem Tag auf einen anderen zu ziehen. Außerdem werden wöchentliche Statistiken angezeigt."
+         },
+         "dbf0-beqr56b8r8brbe5l": {
+            "title": "OnlineStats.com",
+            "desc": "Service zum Sammeln und Überprüfen des öffentlich geteilten Online-Status von Benutzern im Telegram Messenger. Nutzt JWT-Authentifizierung, bizcharts-Diagramme, final-form für Formulare. Es bietet auch i18n-Sprachoptionen und einen Dunkelmodus."
+         },
+         "dbf0-beqr0b890eq9r8b98": {
+            "title": "Musik-App",
+            "desc": "ReactJS- & Redux-Musikplayer. Hat eine mobile Version und nutzt localStorage. Verwendet die AudioSession-API, die Browserfunktionen wie Hotkey-Tasten (Weiter/Zurück, Albumvorschau) ermöglicht."
+         },
+         "fbd07wavab0987erab709adb": {
+            "title": "Anydo",
+            "desc": "To-Do-Listen-Anwendung, nutzt alle CRUD-Operationen (Hinzufügen, Aktualisieren, Lesen oder Löschen – für jede Aufgabe) und hat Funktionen wie Sortierung nach Tags, JWT-Authentifizierung und eine mobile Version."
+         },
+         "fadb0978a8f90b7986da0968": {
+            "title": "Twitter-Klon",
+            "desc": "Dieses Projekt nutzt die final-form-Validierung für die Formularverarbeitung, ermöglicht das Posten von Tweets, hat Routings für Gäste und angemeldete Benutzer und das Abrufen von Tweets."
+         },
+         "0879fbd9078adfb0a7dfb908": {
+            "title": "Nolk-Landingpage",
+            "desc": "Responsives Template mit SVG-Animationen und einem einfachen 3-Schritt-E-Mail-Formular. Entwickelt mit JS und nutzt Gulp als Haupt-Task-Runner."
+         },
+         "a79e04bc-4bf4-4d23-b23d-c2c8221a6180": {
+            "title": "Matro UI",
+            "desc": "👁️ Hochoptimierte UI-Komponenten in einem kleinen Paket. Es ist eine einfache, modulare Bibliothek, die alle wesentlichen Komponenten für jedes React-Projekt bereitstellt."
+         },
+         "d0c97369-e345-4759-a619-0520d4e58274": {
+            "title": "docusaurus-plugin-fix-react",
+            "desc": "Behebt das Problem, bei dem das Node-Paket / exportierte Komponente \"from react\"-Importe verwendet, sodass Webpack diese nicht aus global node_modules/react, sondern aus dem Paketverzeichnis auflöst."
+         },
+         "8fc7da5b-799a-4415-b0ef-f2633b0e55a6": {
+            "title": "Amazon Research Tool",
+            "desc": "Hilft Benutzern, Amazon-Produktinformationen zu entdecken, die besten Preise zu finden, SEO-Keywords zu nutzen, Top-Lieferanten mit Reverse-ASIN zu finden und mehr. Verfügbar im Google Chrome Store und als Firefox-Add-on."
+         },
+         "sbbetb-l43b8r4b54e3f": {
+            "title": "NorithalCV Pure",
+            "desc": "WordPress-Thema, entwickelt für Profis und Kreative, die eine schnelle, leichte Lösung benötigen, um ihre Fähigkeiten und Erfolge zu präsentieren. Ob für ein CV, Portfolio oder minimalistischen Blog, dieses Thema ist eine ausgezeichnete Wahl."
+         },
+         "6034b3c5-a218-4169-a807-e0684d40213f": {
+            "title": "DoHabbit-App",
+            "desc": "Open-Source-Gewohnheitstracker für iOS und Android. Entwickelt, um Benutzern zu helfen, konsistent zu bleiben und ihre tägliche Routine zu verbessern. Es macht das Verfolgen und Erreichen von Fortschritten einfacher und ansprechender."
+          },
+          "3aa5099f-23ad-42a7-a545-340365938388": {
+            "title": "Memento. - Minimalistische Startseite",
+            "desc": "Open-Source, leichtgewichtige und anpassbare Startseiten-Erweiterung für Browser. Zu den Funktionen gehören Hochladen benutzerdefinierter Hintergründe, Auswahl der anzuzeigenden Hintergrundbilder und Drag-and-Drop-Toolbar-Widgets."
+          },
+          "d0c97369-e345-4759-a619-0520d4e58275": {
+            "title": "react-native-drag-n-drop",
+            "desc": "Eine scrollbare React-Native-Drag-and-Drop-Bibliothek, die keine FlatList verwendet, welche manchmal Framedrops auf Android verursacht. Entwickelt mit react-native-reanimated und react-native-gesture-handler. Unterstützt benutzerdefiniertes Item-Rendering, Griffe zur Drag-Initiierung und mehr."
+          }
+      }
+   }
+}
