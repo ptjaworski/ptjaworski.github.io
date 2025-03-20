@@ -3,28 +3,34 @@ import style from './style.module.scss';
 import SectionTitle from '@/components/SectionTitle'
 import Item from './Item';
 import clsx from 'clsx';
+
 import { Project, Projects } from '@/preloaded';
 
 
 const index = () => {
-  const [projects] = useState<Project[]>(Projects.slice(0, 1)); 
+  const [projects] = useState<Project[]>(Projects); 
   
   return (
+    <div>
     <div className={clsx(style.section, "content_wrapper")}>
+      <div className={style.header}>
       <SectionTitle
         title="Latest Projects"
         desc="The recent projects I have worked on"
       />
+      </div>
 
       {projects.map(props => <Item {...props} key={props.id}/>)}
-      <ViewMore/>
     </div>
+    <ViewMore/>
+    </div>
+    
   )
 }
 
 const ViewMore = () => {
   return (
-    <section className={style.view_more}>
+    <section className={style['view_more']}>
       <p>
         <span>View More On</span>
         <svg width="54" height="52" viewBox="0 0 54 52" fill="none" xmlns="http://www.w3.org/2000/svg">

@@ -35,7 +35,7 @@
     "items": {
       "dbbetb-e46b8r8b54e3f": {
         "title": "IGPlus",
-        "desc": "An Instagram extension that allows users to disable Reels, Stories, recommendations, vanity metrics, and customize themes, fonts, and more. Has ~10,000 active users across all platforms."
+        "desc": "An Instagram extension that allows users to disable Reels, Stories, recommendations, vanity metrics, and customize themes, fonts, and more. Currently, it has around 10,000 active users across all platforms."
       },
       "db64-be4dbf8r8b54e3f": {
         "title": "GPT 3.5 / 4 Automation CLI Tool",
@@ -55,7 +55,7 @@
       },
       "db64-rt46b8r8b543f": {
         "title": "SpoPlus for Spotify",
-        "desc": "Adds customization and personalization to the web-version of Spotify. Such as: new themes, fonts, hiding popups, and more. Has ~12,000 active users across all the platforms."
+        "desc": "An extenision that adds customization and personalization to the web-version of Spotify. Such as new themes, fonts, hiding popups, bringing back classic heart button and more. Currently it has around 16,000 active users across all the platforms."
       },
       "db64-betnrgn-ntrt44v4gn": {
         "title": "Chess in Browser",
@@ -82,8 +82,8 @@
         "desc": "This project uses final-form validation for form handling, allows posting tweets, has routings for both guests and logged-in users, and tweets fetching."
       },
       "0879fbd9078adfb0a7dfb908": {
-        "title": "Nolk Landing Page",
-        "desc": "Responsive template with SVG animations and a simple 3-step email form. Built on JS, utilizes Gulp as the main task runner."
+        "title": "Nolk Landing",
+        "desc": "Responsive landing with SVG animations and a simple 3-step email form. Built using Vanila Javascript and Sass, utilizes Gulp as the main task runner."
       },
       "a79e04bc-4bf4-4d23-b23d-c2c8221a6180": {
         "title": "Matro UI",

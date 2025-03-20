@@ -42,7 +42,8 @@ import {
 } from "@/assets"; // in src directory because of <Image placeholder="blur"/>
 import { StaticImageData } from "next/image";
 
-export type Role = "design" | "development"
+export type Role = "design" | "development";
+export type Colors = "GREEN" | "RED" | "PURPLE" | "BLUE" | "GRAY"
 
 export type Project = {
   id: string
@@ -54,65 +55,12 @@ export type Project = {
   source_url?: string,
   preview_url?: string,
   github_count?: number,
-  roles: Role[]
+  roles: Role[],
+  tone: Colors
 }
 
 
 export const Projects: Project[] = [
-  {
-    id: "sbbetb-l43b8r4b54e3f",
-    key: "norithal-wordpress",
-    date: "05.01.2025",
-    img: norithal__img,
-    img__jpg: norithal__jpg,
-    stack: ["Wordpress", "PHP", "JS", "Gulp", "Post CSS"],
-    source_url: "https://github.com/gerwld/NorithalCV/",
-    preview_url: "https://github.com/gerwld/NorithalCV/",
-    roles: ["design", "development"]
-  },
-  {
-    id: "6034b3c5-a218-4169-a807-e0684d40213f",
-    key: "dohabit-app",
-    date: "14.10.2024",
-    img: dohabit__img,
-    img__jpg: dohabit__jpg,
-    stack: ["React Native", "iOS", "Android"],
-    source_url: "https://github.com/gerwld/doHabit/",
-    preview_url: "https://weblxapplications.com/dohabit/",
-    roles: ["design", "development"]
-  },
-  {
-    id: "dbbetb-e46b8r8b54e3f",
-    key: "igp",
-    date: "12.11.2023",
-    img: igplus__img,
-    img__jpg: igplus__jpg,
-    stack: ["Chrome", "MS Egde", "Firefox"],
-    source_url: "https://github.com/gerwld/igplus-extension/",
-    preview_url: "https://weblxapplications.com/igp/",
-    github_count: 38,
-    roles: ["design", "development"]
-  },
-  {
-    id: "0879fbd9078adfb0a7dfb908",
-    key: "nolk-mobile-first",
-    date: "21.08.2021",
-    img: nolk_template_img,
-    img__jpg: nolk_template_img__jpg,
-    source_url: "https://github.com/gerwld/nolk-mobile-first/",
-    preview_url: "/nolk-mobile-first/",
-    roles: ["design", "development"]
-  },
-  {
-    id: "3aa5099f-23ad-42a7-a545-340365938388",
-    date: "12.12.2024",
-    key: "memento-extension",
-    img: memento__img,
-    img__jpg: memento__jpg,
-    source_url: "https://github.com/gerwld/memento-extension/",
-    preview_url: "https://weblxapplications.com/memento/",
-    roles: ["design", "development"]
-  },
   {
     id: "a79e04bc-4bf4-4d23-b23d-c2c8221a6180",
     key: "matro",
@@ -123,7 +71,56 @@ export const Projects: Project[] = [
     source_url: "https://github.com/matro-ui/matro-ui",
     preview_url: "https://matro-ui.github.io/docs/intro/",
     github_count: 6,
-    roles: ["design", "development"]
+    roles: ["design", "development"],
+    tone: 'BLUE'
+  },
+  {
+    id: "sbbetb-l43b8r4b54e3f",
+    key: "norithal-wordpress",
+    date: "05.01.2025",
+    img: norithal__img,
+    img__jpg: norithal__jpg,
+    stack: ["Wordpress", "PHP", "JS", "Gulp", "Post CSS"],
+    source_url: "https://github.com/gerwld/NorithalCV/",
+    // preview_url: "https://github.com/gerwld/NorithalCV/",
+    roles: ["design", "development"],
+    tone: 'GREEN'
+  },
+  {
+    id: "6034b3c5-a218-4169-a807-e0684d40213f",
+    key: "dohabit-app",
+    date: "14.10.2024",
+    img: dohabit__img,
+    img__jpg: dohabit__jpg,
+    stack: ["React Native", "iOS", "Android", "Tablet Support", "Animations", "Open Source"],
+    source_url: "https://github.com/gerwld/doHabit/",
+    preview_url: "https://weblxapplications.com/dohabit/",
+    roles: ["design", "development"],
+    tone: 'BLUE'
+  },
+  {
+    id: "0879fbd9078adfb0a7dfb908",
+    stack: ["Gulp", "JavaScript", "Mobile-first Design", "SVG", "Lotify"],
+    key: "nolk-mobile-first",
+    date: "21.08.2021",
+    img: nolk_template_img,
+    img__jpg: nolk_template_img__jpg,
+    source_url: "https://github.com/gerwld/nolk-mobile-first/",
+    preview_url: "/nolk-mobile-first/",
+    roles: ["design", "development"],
+    tone: 'GRAY'
+  },
+  {
+    id: "3aa5099f-23ad-42a7-a545-340365938388",
+    stack: ["Chrome", "Firefox", "Opera", "Browser Extensions"],
+    date: "12.12.2024",
+    key: "memento-extension",
+    img: memento__img,
+    img__jpg: memento__jpg,
+    source_url: "https://github.com/gerwld/memento-extension/",
+    preview_url: "https://weblxapplications.com/memento/",
+    roles: ["design", "development"],
+    tone: 'GREEN'
   },
   {
     id: "db64-be4dbf8r8b54e3f",
@@ -131,146 +128,161 @@ export const Projects: Project[] = [
     date: "14.03.2023",
     img: gpt__img,
     img__jpg: gpt__jpg,
-    stack: ["Python", "Selenium", "Pipelines"],
+    stack: ["Python", "Selenium", "Pipelines", "Automation"],
     source_url: "https://github.com/gerwld/gpt4_selenium/",
-    preview_url: "https://github.com/gerwld/gpt4_selenium/",
+    // preview_url: "https://github.com/gerwld/gpt4_selenium/",
     github_count: 6,
-    roles: ["design", "development"]
+    roles: ["design", "development"],
+    tone: 'PURPLE'
   },
-  {
-    id: "db64-betnrwnrt45v4gn",
-    key: "lc",
-    date: "27.08.2023",
-    img: lichesspro__img,
-    img__jpg: lichesspro__jpg,
-    stack: ["Chrome", "MS Egde", "Firefox", "Extension"],
-    source_url: "https://github.com/chesshelper/lichesshelper/",
-    preview_url: "https://weblxapplications.com/lc/",
-    roles: ["design", "development"]
-  },
-  {
-    id: "d0c97369-e345-4759-a619-0520d4e58275",
-    key: "rn-draggable",
-    date: "28.02.2024",
-    img: draglist__img,
-    img__jpg: draglist__jpg,
-    stack: ["React Native", "iOS", "Android", "Web", "npmjs"],
-    source_url: "https://github.com/gerwld/react-native-drag-n-drop-everywhere",
-    preview_url:
-      "https://www.npmjs.com/package/react-native-drag-n-drop-everywhere",
-    roles: ["design", "development"]
-  },
-  {
-    id: "8fc7da5b-799a-4415-b0ef-f2633b0e55a6",
-    key: "amazon-asin",
-    date: "10.01.2024",
-    img: gwarda__img,
-    img__jpg: gwarda__jpg,
-    stack: ["Amazon", "Research", "Chrome", "Firefox"],
-    source_url: "https://github.com/gerwld/gwardaapp_amazon",
-    preview_url: "https://github.com/gerwld/gwardaapp_amazon",
-    roles: ["design", "development"]
-  },
+  // {
+  //   id: "db64-betnrwnrt45v4gn",
+  //   key: "lc",
+  //   date: "27.08.2023",
+  //   img: lichesspro__img,
+  //   img__jpg: lichesspro__jpg,
+  //   stack: ["Chrome", "MS Egde", "Firefox", "Extension"],
+  //   source_url: "https://github.com/chesshelper/lichesshelper/",
+  //   preview_url: "https://weblxapplications.com/lc/",
+  //   roles: ["design", "development"]
+  // },
+  // {
+  //   id: "d0c97369-e345-4759-a619-0520d4e58275",
+  //   key: "rn-draggable",
+  //   date: "28.02.2024",
+  //   img: draglist__img,
+  //   img__jpg: draglist__jpg,
+  //   stack: ["React Native", "iOS", "Android", "Web", "npmjs"],
+  //   source_url: "https://github.com/gerwld/react-native-drag-n-drop-everywhere",
+  //   preview_url:
+  //     "https://www.npmjs.com/package/react-native-drag-n-drop-everywhere",
+  //   roles: ["design", "development"]
+  // },
+  // {
+  //   id: "8fc7da5b-799a-4415-b0ef-f2633b0e55a6",
+  //   key: "amazon-asin",
+  //   date: "10.01.2024",
+  //   img: gwarda__img,
+  //   img__jpg: gwarda__jpg,
+  //   stack: ["Amazon", "Research", "Chrome", "Firefox"],
+  //   source_url: "https://github.com/gerwld/gwardaapp_amazon",
+  //   preview_url: "https://github.com/gerwld/gwardaapp_amazon",
+  //   roles: ["design", "development"]
+  // },
 
-  {
-    id: "dbf0-beqr0b890eq9r8b98",
-    date: "26.04.2022",
-    key: "music-app",
-    img: music_app_img,
-    img__jpg: music_app_img__jpg,
-    stack: ["AudioSession API", "React", "RWD"],
-    source_url: "https://github.com/gerwld/music-app",
-    preview_url: "/music-app/",
-    roles: ["design", "development"]
-  },
-  {
-    id: "d0c97369-e345-4759-a619-0520d4e58274",
-    date: "28.02.2024",
-    key: "docu",
-    img: docu__img,
-    img__jpg: docu__jpg,
-    stack: ["webpack", "React", "npmjs"],
-    source_url: "https://github.com/gerwld/docusaurus-plugin-fix-react",
-    preview_url:
-      "https://www.npmjs.com/package/docusaurus-plugin-fix-react",
-    roles: ["design", "development"]
-  },
-  {
-    id: "db64-be46bmyr8b54egf",
-    key: "chesshelper-extension",
-    date: "02.08.2023",
-    img: chesspro__img,
-    img__jpg: chesspro__jpg,
-    stack: ["Open-source", "Browser Extension", "Customization", "Gulp"],
-    source_url: "https://github.com/chesshelper/chesshelper",
-    preview_url: "https://weblxapplications.com/ch/",
-    roles: ["design", "development"]
-  },
+  // {
+  //   id: "dbf0-beqr0b890eq9r8b98",
+  //   date: "26.04.2022",
+  //   key: "music-app",
+  //   img: music_app_img,
+  //   img__jpg: music_app_img__jpg,
+  //   stack: ["AudioSession API", "React", "RWD"],
+  //   source_url: "https://github.com/gerwld/music-app",
+  //   preview_url: "/music-app/",
+  //   roles: ["design", "development"]
+  // },
+  // {
+  //   id: "d0c97369-e345-4759-a619-0520d4e58274",
+  //   date: "28.02.2024",
+  //   key: "docu",
+  //   img: docu__img,
+  //   img__jpg: docu__jpg,
+  //   stack: ["webpack", "React", "npmjs"],
+  //   source_url: "https://github.com/gerwld/docusaurus-plugin-fix-react",
+  //   preview_url:
+  //     "https://www.npmjs.com/package/docusaurus-plugin-fix-react",
+  //   roles: ["design", "development"]
+  // },
   {
     id: "db64-be46b8rht53f",
     key: "gallery",
     date: "14.04.2022",
     img: gallery__img,
     img__jpg: gallery__jpg,
-    stack: ["JavaScript"],
-    source_url: "https://codepen.io/gerwld/pen/poxyvrg/",
-    preview_url: "https://github.com/gerwld/parallax-gallery/",
-    roles: ["design", "development"]
+    stack: ["JavaScript", "CSS", "Parallax"],
+    source_url: "https://github.com/gerwld/parallax-gallery/",
+    preview_url: "https://codepen.io/gerwld/pen/poxyvrg/",
+    roles: ["design", "development"],
+    tone: 'GRAY'
   },
-
+  {
+    id: "dbbetb-e46b8r8b54e3f",
+    key: "igp",
+    date: "12.11.2023",
+    img: igplus__img,
+    img__jpg: igplus__jpg,
+    stack: ["Browser Extensions", "Chrome", "MS Egde", "Firefox for Android", "Opera"],
+    source_url: "https://github.com/gerwld/igplus-extension/",
+    preview_url: "https://weblxapplications.com/igp/",
+    github_count: 38,
+    roles: ["design", "development"],
+    tone: 'RED'
+  },
   {
     id: "db64-rt46b8r8b543f",
     key: "spotify-extension",
     date: "23.10.2022",
     img: spoplus__img,
     img__jpg: spoplus__jpg,
-    stack: ["Browser Extension", "Customization", "Gulp"],
+    stack: ["Browser Extensions", "Customization", "Gulp", "State Management", "Advanced CSS"],
     source_url: "https://github.com/gerwld/spoplus-extension/",
     preview_url: "https://weblxapplications.com/sp/",
     roles: ["design", "development"],
-    github_count: 14
+    github_count: 14,
+    tone: 'GREEN'
   },
-  {
-    id: "db64-be46b8r8b54e3f",
-    key: "training-peaks",
-    date: "27.06.2022",
-    img: training_app__img,
-    img__jpg: training_app__jpg,
-    source_url: "https://github.com/gerwld/training-peaks/",
-    roles: ["design", "development"]
-  },
-  {
-    id: "dbf0-beqr56b8r8brbe5l",
-    key: "os",
-    date: "02.04.2022",
-    img: onlinestats__img,
-    img__jpg: onlinestats__jpg,
-    preview_url: "https://tgmetrics.com",
-    source_url:
-      "https://github.com/123-develop/is-online-telegram-frontend/",
-    roles: ["design", "development"]
-  },
-  {
-    id: "fbd07wavab0987erab709adb",
-    key: "anydo",
-    date: "12.09.2022",
-    img: anydo_clone_img,
-    img__jpg: anydo_clone_img__jpg,
-    stack: ["JWT Auth", "RWD"],
-    source_url: "https://github.com/gerwld/anydo",
-    preview_url: "/anydo/",
-    roles: ["design", "development"]
-  },
-  {
-    id: "db64-betnrgn-ntrt44v4gn",
-    key: "chessgame",
-    date: "16.08.2023",
-    img: chessgame__img,
-    img__jpg: chessgame__jpg,
-    source_url: "https://github.com/gerwld/chess_game/",
-    preview_url: "/chess_game/",
-    roles: ["design", "development"]
-  },
+  // {
+  //   id: "db64-be46bmyr8b54egf",
+  //   key: "chesshelper-extension",
+  //   date: "02.08.2023",
+  //   img: chesspro__img,
+  //   img__jpg: chesspro__jpg,
+  //   stack: ["Open-source", "Browser Extension", "Customization", "Gulp"],
+  //   source_url: "https://github.com/chesshelper/chesshelper",
+  //   preview_url: "https://weblxapplications.com/ch/",
+  //   roles: ["design", "development"]
+  // },
+  // {
+  //   id: "db64-be46b8r8b54e3f",
+  //   key: "training-peaks",
+  //   date: "27.06.2022",
+  //   img: training_app__img,
+  //   img__jpg: training_app__jpg,
+  //   source_url: "https://github.com/gerwld/training-peaks/",
+  //   roles: ["design", "development"]
+  // },
+  // {
+  //   id: "dbf0-beqr56b8r8brbe5l",
+  //   key: "os",
+  //   date: "02.04.2022",
+  //   img: onlinestats__img,
+  //   img__jpg: onlinestats__jpg,
+  //   preview_url: "https://tgmetrics.com",
+  //   source_url:
+  //     "https://github.com/123-develop/is-online-telegram-frontend/",
+  //   roles: ["design", "development"]
+  // },
+  // {
+  //   id: "fbd07wavab0987erab709adb",
+  //   key: "anydo",
+  //   date: "12.09.2022",
+  //   img: anydo_clone_img,
+  //   img__jpg: anydo_clone_img__jpg,
+  //   stack: ["JWT Auth", "RWD"],
+  //   source_url: "https://github.com/gerwld/anydo",
+  //   preview_url: "/anydo/",
+  //   roles: ["design", "development"]
+  // },
+  // {
+  //   id: "db64-betnrgn-ntrt44v4gn",
+  //   key: "chessgame",
+  //   date: "16.08.2023",
+  //   img: chessgame__img,
+  //   img__jpg: chessgame__jpg,
+  //   source_url: "https://github.com/gerwld/chess_game/",
+  //   preview_url: "/chess_game/",
+  //   roles: ["design", "development"]
+  // },
   // {
   //   id: "fadb0978a8f90b7986da0968",
   //   date: "02.07.2021",

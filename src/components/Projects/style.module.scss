@@ -1,8 +1,64 @@
+
+.section {
+    top: 0;
+}
+
+.header {
+    position:sticky;
+    top: 90px; 
+}
+
+.item {
+    position:sticky;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    height: 100vh;
+    top: 160px;
+    pointer-events: none;
+
+    &.GREEN .block {
+        --block-bg: #1b3730;
+        --block-bg-contrast: #2C6354;
+    }
+
+    &.RED .block {
+        --block-bg: #382126;
+        --block-bg-contrast: #60333b;
+        --button-bg: #452334;
+        --button-color: #c98392;
+    }
+
+    &.PURPLE .block {
+         --block-bg: #272138;
+        --block-bg-contrast: #393360;
+        --button-bg: #2e2345;
+        --button-color: #9786cf;
+    }
+
+    &.BLUE .block {
+        --block-bg: #1d2a3b;
+        --block-bg-contrast: #334960;
+        --button-bg: #213041;
+        --button-color: #85acce;
+    }
+
+    &.GRAY .block {
+        --block-bg: #2c323a;
+        --block-bg-contrast: #48525c;
+        --button-bg: #323a43;
+        --button-color: #b7c7d3;
+    }
+}
+
 .block {
-    --block-bg: #254C42;
-    --block-bg-contrast: #2C6354;
-    --block-rad: 1.2rem;
-    --block-rad-sec: 5rem;
+    pointer-events: all;
+    --block-bg: #284941;
+    --block-bg-contrast: #2d594d;
+    --button-bg: #264a41;
+    --button-color: #83cab8;
+    --block-rad: 1rem;
+    --block-rad-sec: 10rem;
     margin-bottom: 2rem;
     padding-top: 2.2rem;
     position: relative;
@@ -14,15 +70,16 @@
         text-align: center;
         color: rgba(255, 255, 255, 0.4);
         font-family: var(--fw-500);
-        font-size: 1.4rem;
-        border-top-right-radius: calc(var(--block-rad) * 1.5);
+        font-size: 1.28rem;
+        border-top-right-radius: calc(var(--block-rad) * 4);
         border-top-left-radius: var(--block-rad-sec);
         position: absolute;
         top: 0;
         right: 0;
         pointer-events: none;
+        z-index: 11;
         span {
-            padding-left: 2rem;
+            padding-left: 2.5rem;
         }
     }
 
@@ -31,9 +88,13 @@
         background-color: var(--block-bg);
         padding: 2rem 2.5rem 2rem 2.2rem;
         border-radius: var(--block-rad);
+        border-top-right-radius: 20px;
 
         .title {
             font-size: 2.5rem;
+            line-height: 115%;
+            margin-bottom: 0.4em;
+            // margin-right: 0.5rem;
             font-family: var(--fw-500);
         }
 
@@ -56,11 +117,11 @@
         .stack {
             display: flex;
             flex-wrap: wrap;
-            margin: 1.5rem 0 0.5rem;
+            margin: 1rem 0 0;
 
             span {
                 display: block;
-                color: #51A48F;
+                color: var(--button-color);
                 background-color: rgba(0, 0, 0, 0.15);
                 padding: 0.2em 1em;
                 border-radius: 10px;
@@ -73,20 +134,21 @@
 
         .buttons {
             display: flex;
-            margin: 2rem 0;
+            margin: 10px 0;
 
             a {
                 display: flex;
                 align-items: center;
                 justify-content: center;
-                color: #2C574C;
-                background-color: #8EDBC8;
+                color: var(--button-bg);
+                background-color: var(--button-color);
                 margin-right: 1em;
                 padding: 0.44em 1.2em 0.44em 0.8em;
                 border-radius: 0.8rem;
                 font-family: var(--fw-500);
                 font-size: 0.9rem;
                 transition: opacity 200ms ease;
+                text-wrap: nowrap;
 
                 span {
                     margin-left: 0.5em;
@@ -121,15 +183,18 @@
                 position: relative;
                 z-index: 10;
                 width: 50%;
+                height: 25%;
+                max-height: 90%;
+                align-self: center;
+                margin-bottom: 2rem;
                 padding-bottom: 8px;
                 padding-left: 8px;
-                margin-left: 12px;
+                margin-left: 5px;
                 max-height: 290px;
 
                 img {
                     width: 100%;
                     height: 100%;
-                    overflow: hidden;
                     object-fit: cover;
                     border-radius: var(--img-rad);
                     overflow: hidden;
@@ -188,4 +253,29 @@
             height: 0.78em;
         }
     }
+}
+// bugfix for shown header on bottom
+.view_more {
+    position: relative;
+    z-index: 10;
+    margin-top: -28vh;
+}
+
+
+.item:nth-last-child(2) .content {
+    position: relative;
+    z-index: 10;
+}
+
+.item:nth-last-child(2)::before {
+    display: block;
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: calc(100vh - 400px);
+    background-color: var(--background);
+    bottom: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 1;
 }

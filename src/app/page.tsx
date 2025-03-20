@@ -10,18 +10,18 @@ import { useTranslations } from 'next-intl'
 const page = () => {
   const t = useTranslations();
 
-  useEffect(() => {
-    (async () => {
-      const LocomotiveScroll = (await import("locomotive-scroll")).default;
-      new LocomotiveScroll({
-        lenisOptions: {
-          duration: 1,
-          wheelMultiplier: 0.2,
-          touchMultiplier: 1, 
-        },
-      });
-    })();
-  }, []);
+  // useEffect(() => {
+  //   (async () => {
+  //     const LocomotiveScroll = (await import("locomotive-scroll")).default;
+  //     new LocomotiveScroll({
+  //       lenisOptions: {
+  //         duration: 1,
+  //         wheelMultiplier: 0.2,
+  //         touchMultiplier: 1, 
+  //       },
+  //     });
+  //   })();
+  // }, []);
 
   return (
     <div>
