@@ -1,3 +1,15 @@
+@keyframes pulsate {
+    0% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.2);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+
 .section {
     display: flex;
     align-items: center;
@@ -27,5 +39,9 @@
             opacity: 0.8;
             height: 5px;
         }
+    }
+    .anim_rose {
+        display: inline-block;
+        animation: pulsate 4s infinite ease;
     }
 }

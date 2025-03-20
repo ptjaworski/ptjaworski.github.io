@@ -7,8 +7,9 @@
     top: 0;
     left: 0;
     width: 100%;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    // backdrop-filter: blur(10px);
+    // -webkit-backdrop-filter: blur(10px);
+    background-color: var(--background);
     z-index: 100;
     .header_content {
         display: flex;
