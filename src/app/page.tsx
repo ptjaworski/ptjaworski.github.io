@@ -6,11 +6,38 @@ import Projects from '@/components/Projects'
 import CTASection from "@/components/CTA";
 import Footer from "@/components/Footer";
 import { useTranslations } from 'next-intl'
+import useLenis from '@/hooks/useLenis';
 
 const page = () => {
   const t = useTranslations();
 
-  
+  useEffect(() => {
+
+    // ScrollTrigger.normalizeScroll(true);
+
+    // let scrollSpeed = 0.9; // prop for slower or faster scrolling
+    // let targetScroll = window.scrollY;
+    // let isScrolling = false;
+
+    // function slowScroll() {
+    //   if (!isScrolling) return;
+    //   window.scrollTo(0, targetScroll);
+    //   targetScroll += (window.scrollY - targetScroll) * scrollSpeed;
+    //   requestAnimationFrame(slowScroll);
+    // }
+
+    // window.addEventListener("wheel", (e) => {
+    //   e.preventDefault();
+    //   targetScroll += e.deltaY * scrollSpeed;
+    //   if (!isScrolling) {
+    //     isScrolling = true;
+    //     slowScroll();
+    //   }
+    // }, { passive: false });
+
+  }, [])
+
+  // useLenis();
   // useEffect(() => {
   //   (async () => {
   //     const LocomotiveScroll = (await import("locomotive-scroll")).default;
@@ -18,7 +45,7 @@ const page = () => {
   //       lenisOptions: {
   //         duration: 1,
 
-  //         // wheelMultiplier: 0.2,
+  //         wheelMultiplier: 0.2,
   //         touchMultiplier: 1, 
   //       },
   //     });
@@ -28,10 +55,10 @@ const page = () => {
   return (
     <div>
       <Hero />
-      <HeroAnimate/>
+      <HeroAnimate />
       <Projects />
-      <CTASection/>
-      <Footer/>
+      <CTASection />
+      <Footer />
     </div>
   )
 }

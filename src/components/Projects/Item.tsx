@@ -14,7 +14,8 @@ const Item: React.FC<Project> = (props) => {
         <div className={clsx(style.item, style[tone], "project-item")}>
         <div className={clsx(style.block)}>
             <div className={style.block_dash}>
-                <span>May 2025</span>
+                {/* <span>May 2025</span> */}
+                <span>{date}</span>
             </div>
             <div className={style.content}>
 

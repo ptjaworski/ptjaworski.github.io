@@ -22,13 +22,13 @@ const index = () => {
       <div className={clsx(style.header, isScrolled && style.scrolled)}>
         <div className={clsx(style.header_content, "content_wrapper")}>
           <Link href="/" className={style.logo}>
-            @code by Patryk
+            © code by Patryk
           </Link>
 
           <nav className={style.nav}>
             <a href="https://github.com/gerwld" target="_blank">Github</a>
             <Link href="/contact">Contact</Link>
-            <a href="https://github.com/gerwld" target="_blank">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/p-jaworski/" target="_blank">LinkedIn</a>
           </nav>
         </div>
       </div>

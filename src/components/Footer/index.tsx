@@ -8,7 +8,7 @@ const index = () => {
       <span>©MMXXV Patryk Jaworski</span>
       <nav className={style.nav}>
             <a href="https://github.com/gerwld" target="_blank">Github</a>
-            <a href="https://github.com/gerwld" target="_blank">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/p-jaworski/" target="_blank">LinkedIn</a>
           </nav>
     </footer>
   )

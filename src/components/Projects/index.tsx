@@ -39,7 +39,7 @@ const Index = () => {
         },
         onLeaveBack: () => {
           // if(index !== 0)
-          gsap.to(block, { translateY: -10, opacity: 1, scale: 0.9, duration: 1, ease: "power2.inOut" });
+          gsap.to(block, { translateY: -10, opacity: 1, scale: 1, duration: 1, ease: "power2.inOut" });
         },
       });
     });
@@ -76,7 +76,7 @@ const ViewMore = () => {
         </svg>
         <span>Github</span>
       </p>
-      <a href="#" target="_blank">
+      <a href="https://github.com/gerwld" target="_blank">
         <span>more</span>
         <svg width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M1.08301 1L8.08301 8L1.08301 15" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
