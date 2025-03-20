@@ -1,5 +1,5 @@
 import { Project } from '@/preloaded'
-import React from 'react'
+import React, { useRef } from 'react'
 import style from './style.module.scss';
 import { useTranslations } from 'next-intl';
 import Image from 'next/image';
@@ -7,10 +7,12 @@ import clsx from 'clsx';
 
 const Item: React.FC<Project> = (props) => {
     const { id, date, img, img__jpg, stack, source_url, preview_url, github_count, roles, tone } = props;
-    const t = useTranslations(`projects.items.${id}`);
+    const t = useTranslations(`projects.items.${id}`);    
+
+
     return (
-        <div className={clsx(style.item, style[tone])}>
-        <div className={style.block}>
+        <div className={clsx(style.item, style[tone], "project-item")}>
+        <div className={clsx(style.block)}>
             <div className={style.block_dash}>
                 <span>May 2025</span>
             </div>

@@ -29,7 +29,7 @@ const AnimationBlock: React.FC<{ isOpposite?: boolean }> = ({ isOpposite }) => {
     });
 
     const playAnimation = (time: number) => {
-      const deltaTime = (time - lastTime) / 16.67; // Normalize to ~60fps time step (16.67ms per frame)
+      const deltaTime = (time - lastTime) / 16.67; // normalize to ~60fps time step (16.67ms per frame)
       lastTime = time;
 
       if (xPercent <= -100) xPercent = 0;
