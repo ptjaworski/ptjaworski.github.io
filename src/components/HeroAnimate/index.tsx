@@ -11,39 +11,48 @@ const AnimationBlock: React.FC<{isOpposite?: boolean}> = ({isOpposite}) => {
   const slider = useRef<HTMLDivElement>(null);
   let xPercent = 0;
   let direction = -1;
+  let animationFrameId: number;
 
   useEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
 
-    gsap.to(slider.current,{
+    gsap.to(slider.current, {
       scrollTrigger: {
         trigger: document.documentElement,
         start: 0,
         end: window.innerHeight,
         scrub: true,
-        onUpdate: e => direction = e.direction * -1
+        onUpdate: e => (direction = e.direction * -1),
       },
-      x: "=-300px",
+      x: '=-300px',
+    });
 
-    })
+    const playAnimation = () => {
+      if (xPercent <= -100) xPercent = 0;
+      if (xPercent > 0) xPercent = -100;
+      if (firstRef.current && secRef.current) {
+        gsap.set(firstRef.current, { xPercent });
+        gsap.set(secRef.current, { xPercent });
+        xPercent += (isOpposite ? 0.024 : 0.012) * direction;
+        animationFrameId = requestAnimationFrame(playAnimation);
+      }
+    };
 
-    requestAnimationFrame(animation);
+    const scrollTrigger = ScrollTrigger.create({
+      trigger: slider.current,
+      start: 'top bottom',
+      end: 'bottom top',
+      onEnter: () => playAnimation(),
+      onLeave: () => cancelAnimationFrame(animationFrameId),
+      onEnterBack: () => playAnimation(),
+      onLeaveBack: () => cancelAnimationFrame(animationFrameId),
+    });
+
+    return () => {
+      cancelAnimationFrame(animationFrameId);
+      scrollTrigger.kill();
+    };
   }, []);
-
-  const animation = () => {
-    if(xPercent <= -100) {
-      xPercent = 0;
-    }
-    if(xPercent > 0) {
-      xPercent = -100;
-    }
-    if (firstRef.current && secRef.current) {
-      gsap.set(firstRef.current, { xPercent });
-      gsap.set(secRef.current, { xPercent });
-      xPercent += (isOpposite ? 0.024 : 0.012) * direction;
-      requestAnimationFrame(animation);
-    }
-  };
 
   return (
     <div ref={slider} className={clsx(style.container, isOpposite && style.isOpposite)}>
@@ -55,7 +64,8 @@ const AnimationBlock: React.FC<{isOpposite?: boolean}> = ({isOpposite}) => {
 
 const Line = forwardRef<HTMLDivElement>((_, ref) => {
   const stack = [
-    'React', 'Typescript', 'Next.js', 'React Native', 'Sass', 'Figma', 'PHP', 'GSAP', 'Redux', 'Gulp', 'Tailwind', 'Preact', 'Git',  'React', 'Typescript', 'Next.js', 'React Native', 'Sass', 'Figma', 'PHP', 'GSAP', 'Redux', 'Gulp', 'Tailwind', 'Preact', 'Git'
+    'React', 'Typescript', 'Next.js', 'React Native', 'Sass', 'Figma', 'PHP', 'GSAP', 'Redux', 'Gulp', 'Tailwind', 'Preact', 'Git',
+    'React', 'Typescript', 'Next.js', 'React Native', 'Sass', 'Figma', 'PHP', 'GSAP', 'Redux', 'Gulp', 'Tailwind', 'Preact', 'Git'
   ];
   return (
     <div ref={ref} className={clsx(style.line)}>
@@ -70,11 +80,11 @@ Line.displayName = 'Line';
 
 const Content = () => {
   return (
-  <div className={style.animation_container}>
-    <AnimationBlock/>
-    <AnimationBlock isOpposite/>
-  </div>
-  )
-}
+    <div className={style.animation_container}>
+      <AnimationBlock />
+      <AnimationBlock isOpposite />
+    </div>
+  );
+};
 
 export default Content;
