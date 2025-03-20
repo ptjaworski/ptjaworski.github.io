@@ -30,7 +30,7 @@ const Index = () => {
           // Fade out all previous blocks
           blocks.forEach((prevBlock, prevIndex) => {
             if (prevIndex < index) {
-              gsap.to(prevBlock, { translateY: -10, duration: 0.5, ease: "power2.out" });
+              gsap.to(prevBlock, { translateY: -10, duration: 1, ease: "power2.out" });
             }
           });
   
@@ -39,7 +39,7 @@ const Index = () => {
         },
         onLeaveBack: () => {
           // if(index !== 0)
-          gsap.to(block, { translateY: 0, opacity: 1, scale: 0.9, duration: 0.2, ease: "power2.inOut" });
+          gsap.to(block, { translateY: -10, opacity: 1, scale: 0.9, duration: 1, ease: "power2.inOut" });
         },
       });
     });

@@ -16,7 +16,8 @@ const page = () => {
       new LocomotiveScroll({
         lenisOptions: {
           duration: 1,
-          wheelMultiplier: 0.2,
+
+          // wheelMultiplier: 0.2,
           touchMultiplier: 1, 
         },
       });
