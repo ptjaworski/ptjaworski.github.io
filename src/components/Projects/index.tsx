@@ -1,10 +1,14 @@
+import { useState } from 'react';
 import style from './style.module.scss';
 import SectionTitle from '@/components/SectionTitle'
 import Item from './Item';
 import clsx from 'clsx';
+import { Project, Projects } from '@/preloaded';
 
 
 const index = () => {
+  const [projects, setProjects] = useState<Project[]>(Projects); 
+  
   return (
     <div className={clsx(style.section, "content_wrapper")}>
       <SectionTitle
@@ -12,7 +16,7 @@ const index = () => {
         desc="The recent projects I have worked on"
       />
 
-      <Item/>
+      {projects.map(props => <Item {...props} key={props.id}/>)}
     </div>
   )
 }
