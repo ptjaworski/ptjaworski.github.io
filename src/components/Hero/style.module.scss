@@ -16,8 +16,14 @@
         font-size: 3.4rem;
         font-weight: 600;
         font-family: var(--fw-600);
-        line-height: 1.4em;
+        line-height: 1.4rem;
         margin-bottom: 0.2em;
+        span {
+            display: inline-block;
+            height: 3.4rem;
+            line-height: 3.4rem;
+            position: relative;
+        }
     }
     a {
         display: inline-block;

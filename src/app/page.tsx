@@ -7,6 +7,7 @@ import CTASection from "@/components/CTA";
 import Footer from "@/components/Footer";
 import { useTranslations } from 'next-intl'
 import useLenis from '@/hooks/useLenis';
+import Loader from '@/components/Loader/Loader'
 
 const page = () => {
   const t = useTranslations();
@@ -54,6 +55,7 @@ const page = () => {
 
   return (
     <div>
+      <Loader/>
       <Hero />
       <HeroAnimate />
       <Projects />

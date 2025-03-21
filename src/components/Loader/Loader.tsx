@@ -1,0 +1,54 @@
+import React, { useEffect, useState } from 'react';
+import clsx from 'clsx';
+import style from './style.module.scss';
+
+const greetings = ["Cześć", "Привiт", "Bonjour", "Hello"];
+
+const Loader = () => {
+    const [currentGreeting, setCurrentGreeting] = useState(greetings[0]);
+    const [isHidden, setIsHidden] = useState(false);
+    const [isLoaded, setIsLoaded] = useState(false);
+
+    useEffect(() => {
+        // Prevent scrolling
+        document.body.style.overflow = 'hidden';
+        window.scrollTo(0, 0);
+        
+        const handleLoad = () => {
+            setIsLoaded(true);
+            setTimeout(() => {document.body.style.overflow = '';}, 3000) // restore scroll with delay
+        };
+
+        if (document.readyState === "complete") {
+            handleLoad();
+        } else {
+            window.addEventListener("load", handleLoad);
+            return () => window.removeEventListener("load", handleLoad);
+        }
+    }, []);
+
+    useEffect(() => {
+        if (!isLoaded) return; // Wait until page is loaded
+
+        let index = 0;
+        const interval = setInterval(() => {
+            index++;
+            if (index < greetings.length) {
+                setCurrentGreeting(greetings[index]);
+            } else {
+                clearInterval(interval);
+                setIsHidden(true);
+            }
+        }, 350);
+
+        return () => clearInterval(interval);
+    }, [isLoaded]);
+
+    return (
+        <div className={clsx(style.content, isHidden && style.isHidden)}>
+            <span className={style.first_word}>{currentGreeting},</span>
+        </div>
+    );
+};
+
+export default Loader;

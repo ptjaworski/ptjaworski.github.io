@@ -167,7 +167,8 @@ export const Projects: Project[] = [
   //   stack: ["Amazon", "Research", "Chrome", "Firefox"],
   //   source_url: "https://github.com/gerwld/gwardaapp_amazon",
   //   preview_url: "https://github.com/gerwld/gwardaapp_amazon",
-  //   roles: ["design", "development"]
+  //   roles: ["design", "development"],
+  //   tone: 'GRAY'
   // },
 
   // {
