@@ -5,6 +5,7 @@ import "./general-sans.css";
 import { getLocale } from "next-intl/server";
 import { NextIntlClientProvider } from "next-intl";
 import Favicon from '../../public/favicon.svg';
+import { AnimationProvider } from "@/context/AnimationContext";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -31,7 +32,11 @@ export default async function RootLayout({
   return (
     <html lang={locale}>
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <NextIntlClientProvider>
+          <AnimationProvider>
+          {children}
+          </AnimationProvider>
+          </NextIntlClientProvider>
       </body>
     </html>
   );

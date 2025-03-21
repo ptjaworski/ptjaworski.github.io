@@ -1,19 +1,27 @@
-import React, { useEffect, useRef } from 'react'
-import style from './style.module.scss';
-import Header from '@/components/Header';
-import clsx from 'clsx';
-import gsap from 'gsap';
+"use client";
+
+import React, { useLayoutEffect, useRef } from "react";
+import style from "./style.module.scss";
+import Header from "@/components/Header";
+import clsx from "clsx";
+import gsap from "gsap";
+import { useAnimation } from "@/context/AnimationContext";
 
 const index = () => {
-  const textRef = useRef<HTMLDivElement>(null);
-  useEffect(() => {
+  const textRef = useRef<HTMLSpanElement>(null);
+  const { hasAnimated, setHasAnimated } = useAnimation(); // global animation state
+
+  useLayoutEffect(() => {
+    if (hasAnimated) return; 
+    setHasAnimated(true); 
+
     const handleLoad = () => {
       if (textRef.current) {
         const textEl = textRef.current;
         const textRect = textEl.getBoundingClientRect();
         const centerX = window.innerWidth / 2 - textRect.width / 2;
         const centerY = window.innerHeight / 2 - textRect.height / 2;
-  
+
         gsap.from(textEl, {
           x: centerX - textRect.left,
           y: centerY - textRect.top,
@@ -25,15 +33,14 @@ const index = () => {
         });
       }
     };
-  
+
     if (document.readyState === "complete") {
       handleLoad();
     } else {
       window.addEventListener("load", handleLoad);
       return () => window.removeEventListener("load", handleLoad);
     }
-  }, []);
-  
+  }, [hasAnimated]); // Depend on global state
 
   return (
     <div className={clsx(style.content, "content_wrapper")}>

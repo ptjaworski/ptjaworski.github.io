@@ -1,18 +1,23 @@
 import React, { useEffect, useState } from 'react';
 import clsx from 'clsx';
 import style from './style.module.scss';
+import { useAnimation } from '@/context/AnimationContext';
+
 
 const greetings = ["Cześć", "Привiт", "Bonjour", "Hello"];
 
 const Loader = () => {
+    const { hasAnimated, setHasAnimated } = useAnimation(); // global animation state
     const [currentGreeting, setCurrentGreeting] = useState(greetings[0]);
-    const [isHidden, setIsHidden] = useState(false);
-    const [isLoaded, setIsLoaded] = useState(false);
+    const [isHidden, setIsHidden] = useState(hasAnimated);
+    const [isLoaded, setIsLoaded] = useState(hasAnimated);
 
     useEffect(() => {
         // Prevent scrolling
-        document.body.style.overflow = 'hidden';
-        window.scrollTo(0, 0);
+        if(!isLoaded) {
+            document.body.style.overflow = 'hidden';
+            window.scrollTo(0, 0);
+        }
         
         const handleLoad = () => {
             setIsLoaded(true);
