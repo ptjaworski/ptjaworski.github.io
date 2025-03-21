@@ -59,7 +59,8 @@
       margin-right: 0.2em;
       margin-top: 0.01em;
       position: relative;
-      .char>span {
+      .char>span:nth-child(2) {
+        user-select: none;
         // @for $i from 0 to 10000 {
         //   &:nth-child(#{$i}) {
         //     transition: 100ms opacity #{$i * 1000ms} ease;

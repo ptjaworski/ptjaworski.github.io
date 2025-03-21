@@ -263,15 +263,16 @@
     z-index: 10;
 }
 
-.item:nth-last-child(2)::before {
+.item:nth-last-child(2)::before { // overflow block to hide the header
     display: block;
     position: absolute;
     content: "";
     width: 100%;
     height: calc(100vh - 400px);
     background-color: var(--background);
+    // background-color: red;
     bottom: 0;
-    left: 0;
+    left: -100px;
     bottom: 0;
     z-index: 1;
 }

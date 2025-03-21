@@ -5,7 +5,6 @@ import Item from "./Item";
 import clsx from "clsx";
 
 import { Projects } from "@/preloaded";
-import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/all";
 
@@ -16,8 +15,8 @@ const Index = () => {
     const blocks = document.querySelectorAll(".project-item");
   
     blocks.forEach((block, index) => {
-      if(index !== 0) {
-      gsap.set(block, { opacity: 1, scale: 0.9 });
+      if (index !== 0) {
+        gsap.set(block, { opacity: 1, scale: 0.9 });
       }
   
       ScrollTrigger.create({
@@ -38,12 +37,29 @@ const Index = () => {
           gsap.to(block, { translateY: 0, opacity: 1, scale: 1, duration: 1, ease: "power2.out" });
         },
         onLeaveBack: () => {
-          // if(index !== 0)
-          gsap.to(block, { translateY: -10, opacity: 1, scale: 1, duration: 1, ease: "power2.inOut" });
+          // If not the first block, revert to initial scale
+          if (index !== 0) {
+            gsap.to(block, { translateY: 0, opacity: 1, scale: 0.9, duration: 1, ease: "power2.inOut" });
+          }
         },
       });
     });
+  
+    // global ScrollTrigger to reset all when scrolling back to the top
+    ScrollTrigger.create({
+      trigger: blocks[0],
+      start: "top top",
+      onEnterBack: () => {
+        blocks.forEach((block, index) => {
+          if (index !== 0) {
+            gsap.to(block, { scale: 0.9, opacity: 1, translateY: 0, duration: 1, ease: "power2.out" });
+          }
+        });
+      }
+    });
+  
   }, []);
+  
   
 
   return (
