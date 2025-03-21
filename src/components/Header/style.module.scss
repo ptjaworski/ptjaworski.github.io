@@ -18,6 +18,53 @@
         border-bottom: 1px solid rgb(42, 42, 47);
     }
 
+    .logo{
+        display: flex;
+        cursor: pointer;
+        p{
+            margin: 0px;
+            font-size: 0.96rem;
+            transition: all 0.5s cubic-bezier(0.76, 0, 0.24, 1);
+        }
+        .name{
+            display: flex;
+            position: relative;
+            overflow: hidden;
+            white-space: nowrap;
+            margin-left: 5px;
+            transition: all 0.5s cubic-bezier(0.76, 0, 0.24, 1);
+            p{
+                position: relative;
+                transition: transform 0.5s cubic-bezier(0.76, 0, 0.24, 1);
+                &:nth-of-type(2){
+                    padding-left: 0.3em;
+                }
+                &:nth-of-type(3){
+                    position: absolute;
+                    left: 118px;
+                    padding-left: 0.3em;
+                }
+            }
+        }
+        &:hover{
+            .copyright{
+                transform: rotate(360deg);
+            }
+            .name{
+                padding-right: 30px;
+                .codeBy{
+                    transform: translateX(-100%);
+                }
+                .patryk{
+                    transform: translateX(-65px);
+                }
+                .jaworski{
+                    transform: translateX(-65px);
+                }
+            }
+        }
+    }
+
     .header_content {
         display: flex;
         align-items: center;
@@ -38,6 +85,6 @@
         &:hover {
             opacity: 0.5;
         }
-        font-size: 0.98rem;
+        font-size: 0.94rem;
     }
 }

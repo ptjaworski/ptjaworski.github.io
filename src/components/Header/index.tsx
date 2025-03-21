@@ -22,7 +22,12 @@ const index = () => {
       <div className={clsx(style.header, isScrolled && style.scrolled)}>
         <div className={clsx(style.header_content, "content_wrapper")}>
           <Link href="/" className={style.logo}>
-            © code by Patryk
+                <p className={style.copyright}>©</p>
+                <div className={style.name}>
+                    <p className={style.codeBy}>Code by</p>
+                    <p className={style.patryk}>Patryk</p>
+                    <p className={style.jaworski}>Jaworski</p>
+                </div>
           </Link>
 
           <nav className={style.nav}>
