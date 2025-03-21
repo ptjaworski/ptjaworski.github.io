@@ -68,6 +68,7 @@ const Index = () => {
         <div className={style.header}>
           <SectionTitle title="Latest Projects" desc="The recent projects I have worked on" />
         </div>
+        
         {Projects.map((props) => (
             <Item {...props} key={props.id} />
         ))}

@@ -60,6 +60,8 @@
     position: relative;
 
     .block_dash {
+        background-image: url("/noisy4.png");
+        // background-blend-mode: color-burn;
         padding: 0.78rem 1rem 1rem;
         width: 300px;
         background-color: var(--block-bg);
@@ -81,6 +83,8 @@
 
 
     .content {
+        background-image: url("/noisy4.png");
+        // background-blend-mode: color-burn;
         background-color: var(--block-bg);
         padding: 2rem 2.5rem 2rem 2.2rem;
         border-radius: var(--block-rad);
