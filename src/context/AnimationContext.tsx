@@ -4,7 +4,7 @@ import { createContext, useContext, useState } from "react";
 const AnimationContext = createContext<{ hasAnimated: boolean; setHasAnimated: (value: boolean) => void } | undefined>(undefined);
 
 export const AnimationProvider = ({ children }: { children: React.ReactNode }) => {
-  const [hasAnimated, setHasAnimated] = useState(false);
+  const [hasAnimated, setHasAnimated] = useState(true);
   
   return (
     <AnimationContext.Provider value={{ hasAnimated, setHasAnimated }}>

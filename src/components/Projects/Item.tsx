@@ -61,8 +61,10 @@ const Item: React.FC<Project> = (props) => {
                     </div>
                     <div className={style.section_1_preview}>
                             <Image 
-                            src={img}
-                            width={500}
+                            src={img__jpg}
+                            width={3000}
+                            // unoptimized={true}
+                            quality={95}
                             alt={t("title")}
                             placeholder='blur'
                             />

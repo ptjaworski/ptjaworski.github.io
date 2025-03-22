@@ -11,7 +11,6 @@ export { default as music_app_img__jpg } from "./jpg/music-app.jpg";
 export { default as nolk_template_img__jpg } from "./jpg/nolk-template.jpg";
 export { default as twitter_clone_img__jpg } from "./jpg/twitter-clone.jpg";
 export { default as anydo_clone_img__jpg } from "./jpg/anydo-tm.jpg";
-export { default as pfp_img__jpg } from "./jpg/pfp.png";
 
 export { default as norithal__jpg } from "./jpg/norithal.jpg";
 export { default as igplus__jpg } from "./jpg/igplus.jpg";
@@ -37,7 +36,6 @@ export { default as lichesspro__img } from "./lichesspro.webp";
 export { default as spoplus__img } from "./spoplus.webp";
 export { default as chessgame__img } from "./chessgame.webp";
 export { default as dohabit__img } from "./dohabit.webp";
-export { default as pfp_img } from "./pfp.webp";
 
 export { default as gwarda__img } from "./gwarda.webp";
 export { default as matro__img } from "./matro.webp";

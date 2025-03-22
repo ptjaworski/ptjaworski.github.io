@@ -37,8 +37,7 @@ import {
   dohabit__img,
   memento__jpg,
   memento__img,
-  draglist__img,
-  draglist__jpg
+
 } from "@/assets"; // in src directory because of <Image placeholder="blur"/>
 import { StaticImageData } from "next/image";
 
