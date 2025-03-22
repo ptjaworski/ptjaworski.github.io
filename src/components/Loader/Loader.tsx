@@ -4,7 +4,7 @@ import style from './style.module.scss';
 import { useAnimation } from '@/context/AnimationContext';
 
 
-const greetings = ["Cześć", "Привiт", "Bonjour", "Hello"];
+const greetings = ["Cześć,", "Привiт,", "Bonjour,", ""];
 
 const Loader = () => {
     const { hasAnimated, setHasAnimated } = useAnimation(); // global animation state
@@ -44,14 +44,14 @@ const Loader = () => {
                 clearInterval(interval);
                 setIsHidden(true);
             }
-        }, 350);
+        }, 400);
 
         return () => clearInterval(interval);
     }, [isLoaded]);
 
     return (
         <div className={clsx(style.content, isHidden && style.isHidden)}>
-            <span className={style.first_word}>{currentGreeting},</span>
+            <span className={style.first_word}>{currentGreeting}</span>
         </div>
     );
 };
