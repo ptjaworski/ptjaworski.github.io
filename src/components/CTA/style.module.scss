@@ -17,6 +17,10 @@
     justify-content: center;
     flex-direction: column;
     min-height: 90vh;
+
+    .content {
+      position: relative;
+    }
     p {
         font-size: 2.97rem;
         font-family: var(--fw-500);
@@ -55,6 +59,20 @@
   padding: 40;
   display: flex;
   flex-wrap: wrap;
+  // user-select: none;
+
+  &.paragraphSelect {
+    position: absolute;
+    top: 0;
+    user-select:text;
+    z-index: 100;
+    font-size: 2.97rem;
+    font-family: var(--fw-500);
+    line-height: 136%;
+    letter-spacing: 0.03em;
+    color: transparent!important;
+  }
+
   .word {
       margin-right: 0.2em;
       margin-top: 0.01em;
