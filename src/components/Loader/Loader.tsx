@@ -50,7 +50,7 @@ const Loader = () => {
     }, [isLoaded]);
 
     return (
-        <div className={clsx(style.content, isHidden && style.isHidden)}>
+        <div className={clsx(style.content, isHidden && style.isHidden, !hasAnimated && style.isAnimate)}>
             <span className={style.first_word}>{currentGreeting}</span>
         </div>
     );
