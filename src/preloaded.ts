@@ -42,7 +42,7 @@ import {
 } from "@/assets"; // in src directory because of <Image placeholder="blur"/>
 import { StaticImageData } from "next/image";
 
-export type Role = "design" | "development";
+export type Role = "design" | "development" | "documentation";
 export type Colors = "GREEN" | "RED" | "PURPLE" | "BLUE" | "GRAY"
 
 export type Project = {
@@ -107,7 +107,7 @@ export const Projects: Project[] = [
     img__jpg: nolk_template_img__jpg,
     source_url: "https://github.com/gerwld/nolk-mobile-first/",
     preview_url: "/nolk-mobile-first/",
-    roles: ["design", "development"],
+    roles: ["development"],
     tone: 'GRAY'
   },
   {
@@ -132,7 +132,7 @@ export const Projects: Project[] = [
     source_url: "https://github.com/gerwld/gpt4_selenium/",
     // preview_url: "https://github.com/gerwld/gpt4_selenium/",
     github_count: 6,
-    roles: ["design", "development"],
+    roles: ["development", "documentation"],
     tone: 'PURPLE'
   },
   // {
@@ -194,18 +194,18 @@ export const Projects: Project[] = [
   //     "https://www.npmjs.com/package/docusaurus-plugin-fix-react",
   //   roles: ["design", "development"]
   // },
-  {
-    id: "db64-be46b8rht53f",
-    key: "gallery",
-    date: "14.04.2024",
-    img: gallery__img,
-    img__jpg: gallery__jpg,
-    stack: ["JavaScript", "CSS", "Parallax"],
-    source_url: "https://github.com/gerwld/parallax-gallery/",
-    preview_url: "https://codepen.io/gerwld/pen/poxyvrg/",
-    roles: ["design", "development"],
-    tone: 'GRAY'
-  },
+  // {
+  //   id: "db64-be46b8rht53f",
+  //   key: "gallery",
+  //   date: "14.04.2024",
+  //   img: gallery__img,
+  //   img__jpg: gallery__jpg,
+  //   stack: ["JavaScript", "CSS", "Parallax"],
+  //   source_url: "https://github.com/gerwld/parallax-gallery/",
+  //   preview_url: "https://codepen.io/gerwld/pen/poxyvrg/",
+  //   roles: ["design", "development"],
+  //   tone: 'GRAY'
+  // },
   {
     id: "dbbetb-e46b8r8b54e3f",
     key: "igp",

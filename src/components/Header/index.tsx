@@ -1,10 +1,10 @@
-import React, { useEffect, useState } from 'react'
+// import React, { useEffect, useState } from 'react'
 import style from './style.module.scss';
-import Link from 'next/link';
+import {Link} from "next-transition-router";
 import clsx from 'clsx';
 
 const index = () => {
-  const [isScrolled, setIsScrolled] = useState<boolean>(false);
+  // const [isScrolled, setIsScrolled] = useState<boolean>(false);
 
   // useEffect(() => {
   //   const handleScroll = () => {
@@ -19,7 +19,7 @@ const index = () => {
   return (
     <>
       <div className={style.fix_gap} />
-      <div className={clsx(style.header, isScrolled && style.scrolled)}>
+      <div className={clsx(style.header)}>
         <div className={clsx(style.header_content, "content_wrapper")}>
           <Link href="/" className={style.logo}>
                 <p className={style.copyright}>©</p>

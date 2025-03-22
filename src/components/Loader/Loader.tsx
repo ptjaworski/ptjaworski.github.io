@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { FC, useEffect, useState } from 'react';
 import clsx from 'clsx';
 import style from './style.module.scss';
 import { useAnimation } from '@/context/AnimationContext';
@@ -6,7 +6,7 @@ import { useAnimation } from '@/context/AnimationContext';
 
 const greetings = ["Cześć,", "Привiт,", "Bonjour,", ""];
 
-const Loader = () => {
+const Loader:FC<{isShort?: boolean}> = ({isShort}) => {
     const { hasAnimated, setHasAnimated } = useAnimation(); // global animation state
     const [currentGreeting, setCurrentGreeting] = useState(greetings[0]);
     const [isHidden, setIsHidden] = useState(hasAnimated);
@@ -33,6 +33,11 @@ const Loader = () => {
     }, []);
 
     useEffect(() => {
+        if(isShort){
+            setIsHidden(true);
+            return; // if isShort is specified - do not animate
+        }
+
         if (!isLoaded) return; // Wait until page is loaded
 
         let index = 0;
@@ -47,11 +52,18 @@ const Loader = () => {
         }, 400);
 
         return () => clearInterval(interval);
-    }, [isLoaded]);
+    }, [isLoaded, isShort]);
 
     return (
-        <div className={clsx(style.content, isHidden && style.isHidden, !hasAnimated && style.isAnimate)}>
-            <span className={style.first_word}>{currentGreeting}</span>
+        <div className={clsx(
+            style.content, 
+            isHidden && style.isHidden, 
+            !hasAnimated && style.isAnimate,
+            isShort && style.isShort
+            )}>
+          {!isShort 
+          ? <span className={style.first_word}>{currentGreeting}</span>
+          : ""}
         </div>
     );
 };

@@ -42,6 +42,9 @@
     background-color: var(--background);
     z-index: 1000;
     transition: background-color 600ms ease 900ms;
+    &.isShort {
+        transition: background-color 600ms ease 0ms;
+    }
 }
 
 .isHidden {

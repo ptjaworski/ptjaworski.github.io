@@ -3,6 +3,7 @@
     align-items: center;
     justify-content: flex-start;
     height: 74vh;
+    height: calc(74vh + var(--hv-height, 60px));
     min-height: 700px;
 }
 
