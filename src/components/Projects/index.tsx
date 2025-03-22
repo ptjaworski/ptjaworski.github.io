@@ -66,7 +66,7 @@ const Index = () => {
     <div>
       <div className={clsx(style.section, "content_wrapper")}> 
         <div className={style.header}>
-          <SectionTitle title="Latest Projects" desc="The recent projects I have worked on" />
+          <SectionTitle title="Latest Projects" desc="Some of the recent projects I've worked on" />
         </div>
         
         {Projects.map((props) => (
