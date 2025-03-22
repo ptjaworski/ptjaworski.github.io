@@ -40,7 +40,7 @@
     align-items: center;
     justify-content: center;
     background-color: var(--background);
-    z-index: 1000;
+    z-index: 170;
     transition: background-color 600ms ease 900ms;
     &.isShort {
         transition: background-color 600ms ease 0ms;

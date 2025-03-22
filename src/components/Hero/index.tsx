@@ -35,7 +35,7 @@ const index = () => {
             gsap.fromTo(textEl, {
               x: centerX - textRect.left,
               y: centerY - textRect.top,
-              zIndex: 1000,
+              zIndex: 171,
               duration: 1,
               opacity: 1,
               ease: "power2.inOut",
@@ -43,7 +43,7 @@ const index = () => {
             {
               x: 0,
               y: 0,
-              zIndex: 1000,
+              zIndex: 171,
               duration: 1,
               opacity: 1,
               ease: "power2.inOut",

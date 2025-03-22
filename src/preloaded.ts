@@ -92,7 +92,7 @@ export const Projects: Project[] = [
     date: "14.10.2024",
     img: dohabit__img,
     img__jpg: dohabit__jpg,
-    stack: ["React Native", "iOS", "Android", "Tablet Support", "Animations", "Open Source"],
+    stack: ["React Native", "iOS", "Android", "Tablet Support", "Graphs", "Animations", "Open Source"],
     source_url: "https://github.com/gerwld/doHabit/",
     preview_url: "https://weblxapplications.com/dohabit/",
     roles: ["design", "development"],

@@ -36,7 +36,7 @@ export function TransitionProvider({ children }: Props) {
                 style={{
                     position: isTransitioning ? "fixed" : "static",
                     inset: 0,
-                    zIndex: 99,
+                    zIndex: 150,
                     backgroundColor: "var(--transition-layer-01)",
                     opacity: 0,
                     pointerEvents: "none",

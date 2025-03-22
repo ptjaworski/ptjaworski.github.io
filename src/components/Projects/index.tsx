@@ -13,10 +13,11 @@ gsap.registerPlugin(ScrollTrigger);
 const Index = () => {
   useEffect(() => {
     const blocks = document.querySelectorAll(".project-item");
+    const scaleFrom = 0.95;
   
     blocks.forEach((block, index) => {
       if (index !== 0) {
-        gsap.set(block, { opacity: 1, scale: 0.9 });
+        gsap.set(block, { opacity: 1, scale: scaleFrom });
       }
   
       ScrollTrigger.create({
@@ -39,7 +40,7 @@ const Index = () => {
         onLeaveBack: () => {
           // If not the first block, revert to initial scale
           if (index !== 0) {
-            gsap.to(block, { translateY: 0, opacity: 1, scale: 0.9, duration: 1, ease: "power2.inOut" });
+            gsap.to(block, { translateY: 0, opacity: 1, scale: scaleFrom, duration: 1, ease: "power2.inOut" });
           }
         },
       });
@@ -52,7 +53,7 @@ const Index = () => {
       onEnterBack: () => {
         blocks.forEach((block, index) => {
           if (index !== 0) {
-            gsap.to(block, { scale: 0.9, opacity: 1, translateY: 0, duration: 1, ease: "power2.out" });
+            gsap.to(block, { scale: scaleFrom, opacity: 1, translateY: 0, duration: 1, ease: "power2.out" });
           }
         });
       }
