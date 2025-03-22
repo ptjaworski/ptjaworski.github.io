@@ -1,0 +1,31 @@
+.content {
+    padding-top: 18vh;
+    min-height: calc(100vh - 150px);
+}
+
+.block {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 0;
+    font-size: 1.14rem;
+    padding-left: 2rem;
+
+    span {
+        line-height: 1.14rem;
+    }
+    a {
+        display: block;
+        line-height: 1.14rem;
+        transition: opacity 300ms ease;
+        padding: 20px;
+        margin-left: -20px;
+        &:hover {
+            opacity: 0.6;
+        }
+    }
+    .slash svg {
+        height: 0.9em;
+        margin: 0 2em;
+        transform: translateY(0.1em);
+    }
+}

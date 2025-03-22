@@ -18,11 +18,6 @@ html {
     color: var(--text, #fff);
 }
 
-html,
-body {
-    min-height: 150vh;
-}
-
 h1,
 h2,
 h3,
