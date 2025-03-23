@@ -73,7 +73,7 @@ const index = () => {
       <p className={style.text}>
         <span className={style.first_word}><span ref={textRef}>Hello,</span></span>
          I'm Patryk, a frontend & mobile developer with over than 3 years of commercial development experience. 
-        I specialize in creating <a href="/nolk-mobile-first" target='_blank'>modern responsive websites</a>, <a href="https://weblxapplications.com/products" target='_blank'>browser extensions</a>, progressive web applications, <a href="https://weblxapplications.com/products/" target='_blank'>mobile apps</a>, client-side code optimization, and much more. I enjoy crafting code from scratch but can also deliver well-structured source code within modern web frameworks. Through a proven software development process, I create high-quality, scalable, and user-friendly digital products.
+        I specialize in creating <a href="/nolk-mobile-first" target='_blank'>modern responsive websites</a>, <a href="https://weblxapplications.com/products" target='_blank'>browser extensions</a>, progressive web applications, <a href="https://weblxapplications.com/products/" target='_blank'>mobile apps</a>, client-side code optimization, and much more. <span className={style.hide_text}>I enjoy crafting code from scratch but can also deliver well-structured source code within modern web frameworks.</span> Through a proven software development process, I create high-quality, scalable, and user-friendly digital products.
       </p>
     </div>
   )

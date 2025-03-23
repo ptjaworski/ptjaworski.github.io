@@ -3,9 +3,7 @@
     position: relative;
     min-height: 200px;
     margin-bottom: 50px;
-    margin-top: -100px;
-
-    // background-color: #fff;
+    margin-top: 0px;
     overflow: hidden;
     max-width: 100vw;
 }
@@ -14,11 +12,7 @@
     position: absolute;
     top: 76px;
     left: -10px;
-    
     width: 105vw;
-    // width: calc(100vw - 2px);
-    // max-width: calc(100vw - 2px);
-
     transform: rotate(-6deg);
     overflow: hidden;
     display: flex;
@@ -28,15 +22,10 @@
     pointer-events: none;
 
     .line {
-        // min-width: 120vw;
-        // display: flex;
         text-wrap: nowrap;
         white-space: nowrap;
-// overflow: hidden;
-// text-overflow: none;
         will-change: transform;
         .st {
-            // flex: 1;
             display: inline-block;
             background-color: #444444;
             color: #000;
@@ -59,5 +48,36 @@
         .st {
             background-color: #B2B2B3;
         }
+    }
+}
+
+@media only screen and (max-width: 610px) {
+    .text {
+        font-size: 1.18rem;
+        font-family: var(--fw-400);
+    }
+    .container {
+        top: 30px;
+    }
+    .animation_container {
+        position: relative;
+        min-height: 100px;
+        margin-bottom: 20px;
+        margin-top: 0px;
+        overflow: hidden;
+        max-width: 100vw;
+    }
+}
+
+@media only screen and (max-width: 450px) {
+    .animation_container {
+        margin: -10px 0 5px;
+    }
+    .container .line .st {
+        font-size: 1.16rem;
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
+        font-family: var(--fw-500);
+        font-weight: 500;
     }
 }

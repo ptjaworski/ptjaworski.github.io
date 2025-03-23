@@ -1,5 +1,4 @@
 .main {
-
     .title {
         display: block;
         font-size: 3rem;
@@ -13,4 +12,22 @@
         font-size: 1.2rem;
     }
     
+}
+
+
+@media only screen and (max-width: 600px) {
+    .main {
+        .title {
+           font-size: 2.6rem;
+        }
+    }
+}
+
+
+@media only screen and (max-width: 450px) {
+    .main {
+        .desc {
+            margin-bottom: max(2rem, 5vh);
+        }
+    }
 }

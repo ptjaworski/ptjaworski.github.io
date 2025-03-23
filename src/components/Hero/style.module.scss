@@ -1,10 +1,13 @@
 .content {
+    --anim-height: 150px;
     display: flex;
     align-items: center;
     justify-content: flex-start;
+    padding-top: var(--anim-height);
     height: 74vh;
-    height: calc(74vh + var(--hv-height, 60px));
-    min-height: 700px;
+    height: calc(88vh + var(--hv-height, 60px) - var(--anim-height, 150px));
+    min-height: 555px;
+    max-height: 750px;
 }
 
 .text {
@@ -44,5 +47,59 @@
             opacity: 0.8;
             height: 4px;
         }
+    }
+}
+
+@media only screen and (max-width: 610px) {
+    .text {
+        font-size: 1.18rem;
+    }
+
+    .content {
+        padding-top: var(--hv-height, 60px);
+        padding-top: calc(var(--hv-height, 60px) + 2rem);
+        padding-bottom: 1rem;
+        min-height: fit-content;
+        height: fit-content;
+    }
+}
+
+@media only screen and (max-width: 450px) {
+    .text {
+        .first_word {
+            font-size: 3rem;
+        }
+        font-size: 1.1rem;
+        font-family: var(--fw-400);
+    }
+    .content {
+        padding-top: var(--hv-height, 60px);
+        padding-top: calc(var(--hv-height, 60px) + 2rem);
+        min-height: fit-content;
+        height: fit-content;
+    }
+    .hide_text {
+        display: none;
+    }
+}
+
+@media only screen and (max-width: 400px) {
+    .text {
+        .first_word {
+            font-size: 2.6rem;
+        }
+    }
+    .text {
+        font-size: 1.18rem;
+    }
+    .content {
+        padding-top: calc(var(--hv-height, 60px) + 1rem);
+    }
+}
+
+
+@media only screen and (max-width: 320px) {
+    .content {
+        padding-bottom: 0.5rem;
     }
 }

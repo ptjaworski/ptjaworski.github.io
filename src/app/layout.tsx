@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import "./globals.css";
+import "./globals.scss";
 import "./general-sans.css";
 import { getLocale } from "next-intl/server";
 import { NextIntlClientProvider } from "next-intl";

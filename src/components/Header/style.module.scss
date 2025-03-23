@@ -1,23 +1,13 @@
-.fix_gap {
-    // padding-top: var(--hv-height, 60px);
-}
-
 .header {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
-    // backdrop-filter: blur(10px);
-    // -webkit-backdrop-filter: blur(10px);
     background-color: var(--background);
     z-index: 160;
-    // transition: border 300ms ease;
-    // border-bottom: 1px solid rgba(76, 76, 86, 0);
-
     &.scrolled {
         border-bottom: 1px solid rgb(42, 42, 47);
     }
-
     .logo{
         display: flex;
         cursor: pointer;
@@ -41,26 +31,24 @@
                 }
                 &:nth-of-type(3){
                     position: absolute;
-                    left: 118px;
+                    left: 7.5em;
                     padding-left: 0.3em;
                 }
             }
         }
         &:hover{
-            .copyright{
-                // transform: scale(0.9) translateX(0px);
-            }
             .name{
+                --transform-width: -4.2em;
                 padding-right: 30px;
                 .codeBy{
                     opacity: 0;
                     transform: translateX(-100%);
                 }
                 .patryk{
-                    transform: translateX(-70px);
+                    transform: translateX(var(--transform-width, -70px));
                 }
                 .jaworski{
-                    transform: translateX(-70px);
+                    transform: translateX(var(--transform-width, -70px));
                 }
             }
         }
@@ -74,7 +62,7 @@
     }
 }
 
-.nav {
+.desktop_nav {
     display: flex;
     font-family: var(--fw-400);
     a {
@@ -87,5 +75,66 @@
             opacity: 0.5;
         }
         font-size: 0.94rem;
+    }
+}
+
+.mobile_nav {
+    display: none;
+}
+
+.mobile_nav__button {
+    z-index: 101;
+}
+
+
+@media only screen and (max-width: 600px) {
+    .desktop_nav { display: none };
+    .mobile_nav {
+        display: flex;
+        .mobile_nav__button {
+            margin-right: -8px;
+        }
+        .mobile_nav__content {
+            --gap: max(var(--hv-height), calc((100vh - 420px) / 1.8));
+            position: fixed;
+            display: flex;
+            justify-content: center;
+            width: 100vw;
+            height: 0;
+            overflow: hidden;
+            z-index: 100;
+            inset: 0;
+            background-color: var(--background);
+
+            &.isOpened {
+                height: 100vh;
+                min-height: 400px;
+                padding-top: var(--gap);
+            }
+
+            .mobile_nav__menu {
+                display: flex;
+                flex-direction: column; 
+                width: 100%;
+                padding: 0;
+                max-height: calc(100vh - var(--gap));
+                overflow-y:  scroll;
+                a {
+                    display: block;
+                    padding: min(1em, 3.8vh) 1rem;
+                    text-transform: uppercase;
+                    text-align: center;
+                    font-size: 1.78rem;
+                }
+            } 
+        }   
+    } 
+    .header {
+        .logo {
+            p {
+                font-size: 1.2rem;
+            }
+        }
+        
     }
 }

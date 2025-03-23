@@ -29,7 +29,7 @@ const page = () => {
       >
         <ContactItem
           label="My email"
-          url='mailto://pjaworski.dev@gmail.com'
+          url='mailto:pjaworski.dev@gmail.com'
           value='pjaworski.dev@gmail.com'
         />
         <ContactItem
