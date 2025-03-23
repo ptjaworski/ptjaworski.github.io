@@ -12,21 +12,30 @@ export function TransitionProvider({ children }: Props) {
     const overlay = useRef<HTMLDivElement | null>(null);
     const [isTransitioning, setIsTransitioning] = useState(false);
 
+    const enterAnim = (next: () => void) => {
+        gsap.timeline()
+        .to(overlay.current, { opacity: 0, duration: 0.3, ease: "power3.inOut", onComplete: () => {
+            setIsTransitioning(false); // hides overlay after animation (to reduce GPU usage)
+            next();
+        } });
+    }
+
     return (
         <TransitionRouter
             auto
-            leave={(next) => {
+            leave={(next, from, to) => {
+                if (from === to) {                    
+                    enterAnim(next);
+                    next(); // bugfix, to prevent anim stuck
+                    return;
+                }
                 setIsTransitioning(true); // makes overlay visible
                 gsap.timeline({
                     onComplete: next,
                 }).to(overlay.current, { opacity: 1, duration: 0.3, ease: "power3.out" });
             }}
             enter={(next) => {
-                gsap.timeline()
-                    .to(overlay.current, { opacity: 0, duration: 0.3, ease: "power3.inOut", onComplete: () => {
-                        setIsTransitioning(false); // hides overlay after animation (to reduce GPU usage)
-                        next();
-                    } });
+                enterAnim(next);
             }}
         >
             {children}
