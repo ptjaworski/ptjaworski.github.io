@@ -6,6 +6,7 @@
 .header {
     position:sticky;
     top: 90px; 
+    top: 12vh; 
     margin-bottom: 1rem;
 }
 
@@ -16,6 +17,7 @@
     justify-content: center;
     height: 100vh;
     top: 160px;
+    top: 21vh;
     pointer-events: none;
 
     &.RED .block {
@@ -230,6 +232,13 @@
     align-items: center;
     justify-content: center;
     padding: 0 0 2rem;
+    .view_more_content {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50px;
+    }
+
     p {
         display: flex;
         align-items: center;
@@ -268,7 +277,7 @@
 .view_more {
     position: relative;
     z-index: 10;
-    margin-top: -28vh;
+    margin-top: calc((100vh - 580px) * -1);
 }
 
 
@@ -289,4 +298,162 @@
     left: -100px;
     bottom: 0px;
     z-index: 1;
+}
+
+@media only screen and (max-width: 950px) {
+    .block {
+        .block_dash {
+            width: 280px;
+            padding: 0.4rem 0 0;
+            span {
+                font-size: 1.1rem;
+                padding: 0 0 0 1rem;
+            }
+        }
+        .content {
+            // padding: 1rem 1rem 1rem 1.5rem;
+            .title {
+                font-size: 2rem;
+            }
+            .desc{
+                font-size: 1.1rem;
+                margin-bottom: 1rem;
+            }
+            .section_1 {
+                min-height: 0;
+            }
+           
+        }
+      
+        .section_1_content {
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+        }
+    }
+}
+
+@media only screen and (max-width: 825px) {
+    .block {
+        .block_dash {
+            width: 240px;
+        }
+        .content {
+            padding: 0.5rem 1rem 1rem 1.5rem;
+        }
+    }
+}
+
+
+@media only screen and (max-width: 1150px) and (min-height: 1024px) { // sticky more part
+    .item {
+        top: 27vh;
+    }
+    .header {
+        top: 20vh
+    }
+
+    .view_more {
+        opacity: 0;
+        transition: opacity 1000ms ease;
+    }
+    
+    .isSticky.view_more {
+        .view_more_content {
+            background-color: var(--background);
+            padding: 15px 20px 15px 40px;
+        }
+        position: sticky;
+        bottom: 10vh;
+        padding-top: 0.5rem;
+        // padding-bottom: 10vh;
+        height: 50px;
+        animation: appear 400ms ease;
+        animation-delay: 500ms;
+        opacity: 1;
+    }
+}
+
+@media only screen and (max-width: 780px) {
+    .block {
+        .content {
+            .stack span {
+                font-size: 0.9rem;
+                padding: 0.2em 0.8em;
+                border-radius: 8px;
+            }
+            .buttons a {
+                font-size: 0.8rem;
+                border-radius: 0.8rem;
+            }
+        }
+    }
+}
+
+
+@media only screen and (max-width: 750px) {
+    .block {
+        .content {
+         .section_1 {
+            .section_1_preview {
+                margin-bottom: 0.5rem;
+                padding-left: 5px;
+                padding-bottom: 0px;
+            }
+         }
+        }
+    }
+}
+
+
+@media only screen and (max-width: 705px) {
+    .block {
+        .block_dash {
+            width: 200px;
+        }
+        .content {
+            padding: 0.5rem 1rem 1rem 1.2rem;
+            .desc {
+                font-size: 1rem;
+            }
+            .buttons {
+                a svg {
+                    height: 1.8em;
+                    width: 1.8em;
+                }
+            }
+            .roles {
+                font-size: 0.9rem;
+            }
+            .title {
+                font-size: 1.8rem;
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 650px) {
+    .block {
+        .block_dash {
+            width: 200px;
+        }
+        .content {
+            .section_1 {
+                display: flex;
+                flex-direction: column-reverse;
+                .title {
+                    // max-width: 50%;
+                }
+                .section_1_preview {
+                    align-self: flex-end;
+                    width: 100%;
+                    margin-top: 10px;
+                    // height: 150px;
+                    // margin-bottom: -80px;
+                }
+            }
+           
+        }
+    }
+
+   
 }
