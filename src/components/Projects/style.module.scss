@@ -4,20 +4,22 @@
 }
 
 .header {
+    --base-inert: max(calc((100vh - 530px)* 0.4), 65px);
     position:sticky;
     top: 90px; 
-    top: 12vh; 
+    top: var(--base-inert);
     margin-bottom: 1rem;
 }
 
 .item {
+    --base-inert: max(calc((100vh - 530px)* 0.4), 65px);
     position:sticky;
     display: flex;
     align-items: flex-start;
     justify-content: center;
     height: 100vh;
     top: 160px;
-    top: 21vh;
+    top: calc((var(--base-inert) + 80px));
     pointer-events: none;
 
     &.RED .block {
@@ -76,6 +78,7 @@
         text-align: center;
         color: rgba(255, 255, 255, 0.28);
         font-family: var(--fw-500);
+        font-weight: 500;
         font-size: 1.28rem;
         border-top-right-radius: calc(var(--block-rad) * 4);
         border-top-left-radius: var(--block-rad-sec);
@@ -101,17 +104,22 @@
         border-radius: var(--block-rad);
         border-top-right-radius: 0px;
 
+        max-height: calc(100vh - var(--base-inert) - 2.2rem - 90px);
+        overflow: hidden;
+
         .title {
             font-size: 2.5rem;
             line-height: 115%;
             margin-bottom: 0.4em;
             font-family: var(--fw-500);
+            font-weight: 600;
         }
 
         .desc {
             font-size: 1.22rem;
             line-height: 168%;
             margin: 0 0 0.5rem;
+            text-overflow: ellipsis;
         }
 
         .roles {
@@ -156,6 +164,7 @@
                 padding: 0.44em 1.2em 0.44em 0.8em;
                 border-radius: 1rem;
                 font-family: var(--fw-500);
+                font-weight: 500;
                 font-size: 0.9rem;
                 transition: opacity 200ms ease;
                 text-wrap: nowrap;
@@ -237,6 +246,8 @@
         align-items: center;
         justify-content: center;
         border-radius: 50px;
+        background-color: var(--background);
+        padding: 15px 20px 15px 40px;
     }
 
     p {
@@ -290,12 +301,12 @@
     display: block;
     position: absolute;
     content: "";
-    width: calc(100% + 100px);
+    width: calc(100% + 200px);
     height: calc(100vh - 400px);
     background-color: var(--background);
-    // background-color: red;
     bottom: 0;
     left: -100px;
+    right: -100px;
     bottom: 0px;
     z-index: 1;
 }
@@ -358,14 +369,9 @@
     }
     
     .isSticky.view_more {
-        .view_more_content {
-            background-color: var(--background);
-            padding: 15px 20px 15px 40px;
-        }
         position: sticky;
         bottom: 10vh;
         padding-top: 0.5rem;
-        // padding-bottom: 10vh;
         height: 50px;
         animation: appear 400ms ease;
         animation-delay: 500ms;
@@ -437,23 +443,162 @@
             width: 200px;
         }
         .content {
+            background-position: 60% 0%;
+        }
+        .block_dash {
+            background-position: 60% 0%;
+        }
+        .content {
             .section_1 {
                 display: flex;
                 flex-direction: column-reverse;
-                .title {
-                    // max-width: 50%;
-                }
                 .section_1_preview {
                     align-self: flex-end;
                     width: 100%;
                     margin-top: 10px;
-                    // height: 150px;
-                    // margin-bottom: -80px;
                 }
             }
            
         }
     }
-
-   
+    .view_more {
+        span {
+            font-size: 1.4rem;
+        }
+        a span {
+            font-size: 1.2rem;
+        }
+        margin-top: calc(-100vh + 650px);
+    }
 }
+
+@media only screen and (max-width: 500px) {
+    .header {
+        --base-inert: 60px;
+    }
+    .item {
+        --base-inert: 70px;
+    }
+
+    .block {
+   
+        .section_1_content {
+            .buttons {
+                margin: 0.6em 0 0.6em;
+                a {
+                font-size: 1.05rem;
+                font-weight: 550;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                }
+            }
+        }
+    }
+
+    .item:nth-last-child(2)::before { 
+        width: calc(100% + 20px);
+        left: -10px;
+        right: -10px;
+    }
+ 
+    .view_more {
+        --base-inert: max(calc((100vh - 530px)* 0.4), 65px);
+        padding: 0 0 1rem;
+        span {
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+        a span {
+            font-size: 1.2rem;
+            font-weight: 400;
+        }
+        a {
+            margin-left: 0.5em;
+            min-height: 45px;
+        }
+        margin-top: calc(-100vh + 620px);
+    }
+}
+
+
+@media only screen and (max-width: 450px) {
+    .block {
+        .section_1_content {
+            margin-top: 0;
+            margin-bottom: 0;
+            .stack {
+                display: none;
+            }
+            .roles {
+                font-size: 1rem;
+                font-weight: 600;
+            }
+            .title {
+                font-size: 2.01rem;
+                margin-bottom: 0.1em;
+            }
+        }
+    }
+ 
+    .view_more {
+        .view_more_content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-radius: 30px;
+        }
+        span {
+            font-size: 6.5vw;
+        }
+        a {
+            width: 50%;
+            margin-top: 1em;
+            margin-left: 0;
+            span {
+                font-size: 1.5rem;
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 500px) and (max-height: 700px) {
+    .view_more {
+        margin-top: calc(-100vh + 560px);
+    }
+    .block {
+        .section_1_content {
+            .stack {
+                display: none;
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 425px) {
+    .section {
+        .header {
+            margin-left: 2.5vw;
+        }
+        margin-left: 0;
+        margin-right: 0;
+        width: 100%;
+        max-width: 100%;
+    }
+    .block {
+        .block_dash {
+            width: 150px;
+            span{ 
+                font-size: 1.16rem;
+            }
+        }
+        .content{
+            .desc {
+                font-size: 1.1rem;
+                font-weight: 400;
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                line-height: 150%;
+            }
+        }
+    }
+}
+

@@ -13,6 +13,7 @@
 .text {
     font-size: 1.28rem;
     font-family: var(--fw-300);
+    font-weight: 300;
     line-height: 1.8em;
     max-width: 1040px;
     .first_word {
@@ -71,6 +72,7 @@
         }
         font-size: 1.1rem;
         font-family: var(--fw-400);
+        font-weight: 400;
     }
     .content {
         padding-top: var(--hv-height, 60px);

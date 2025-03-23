@@ -65,6 +65,7 @@
 .desktop_nav {
     display: flex;
     font-family: var(--fw-400);
+    font-weight: 400;
     a {
         display: block;
         text-transform: uppercase;
@@ -95,7 +96,7 @@
             margin-right: -8px;
         }
         .mobile_nav__content {
-            --gap: max(var(--hv-height), calc((100vh - 420px) / 1.8));
+            --gap: max(calc(var(--hv-height) + 20px), calc((100vh - 420px) / 1.9));
             position: fixed;
             display: flex;
             justify-content: center;
