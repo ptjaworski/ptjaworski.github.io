@@ -4,6 +4,15 @@
     left: 0;
     width: 100%;
     background-color: var(--background);
+    box-shadow: 2px 2px 10px var(--background);
+
+    // background-color: rgb(20, 20, 22, 0.89);
+    // background-image: radial-gradient(rgba(20, 20, 22, 0.741) 1px, rgba(20, 20, 22, .99) 1px);
+    // background-size: 5px 4px;
+    // backdrop-filter: blur(3px);
+    // -webkit-backdrop-filter: blur(2px);
+    // -moz-backdrop-filter: blur(2px);
+
     z-index: 160;
     &.scrolled {
         border-bottom: 1px solid rgb(42, 42, 47);

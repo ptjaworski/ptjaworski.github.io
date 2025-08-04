@@ -3,9 +3,12 @@
     justify-content: space-between;
     align-items: center;
     border-top: 1px solid #4c4c4c;
+    border-color: #28282b;
     padding: 0.8rem 0 1.2rem;
+    padding: 0.8rem 0 max(1.2rem, 4vh);
+    padding: 0.8rem 0 min(max(1.2rem, 4vh), 2.8rem);
     .cred {
-        font-size: 0.9rem;
+        font-size: 0.95rem;
       .copy {
         opacity: 0.5;
         font-size: 0.9em;

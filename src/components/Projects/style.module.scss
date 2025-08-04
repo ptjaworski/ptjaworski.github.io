@@ -8,8 +8,9 @@
     position:sticky;
     top: 90px; 
     top: var(--base-inert);
-    margin-bottom: 1rem;
+    margin-bottom: 1em;
 }
+
 
 .item {
     --base-inert: max(calc((100vh - 530px)* 0.4), 65px);
@@ -60,7 +61,7 @@
     --block-rad: 1rem;
     --block-rad-sec: 10rem;
     margin-bottom: 2rem;
-    padding-top: 2.2rem;
+    padding-top: 37.5px;
     position: relative;
 
     .block_dash {
@@ -88,14 +89,19 @@
         pointer-events: none;
         z-index: -1;
         span {
+            display: block;
             padding-left: 2.5rem;
+            margin-top: -0.2em;
+            @media only screen and (max-width: 500px) {
+                margin-top: 0;
+            }
         }
     }
 
 
     .content {
         background-image: url("/pnoise.jpg");
-        background-size: 1050px 105%;
+        background-size: max(100%, 1050px) 105%;
         background-position: 100% 0%;
         background-blend-mode:luminosity;
         background-repeat: no-repeat;
@@ -210,14 +216,20 @@
                 padding-left: 8px;
                 margin-left: 5px;
                 max-height: 290px;
+                  @media screen and (max-width: 1990px) and (min-width: 1900px) {
+                        max-height: 320px;
+                    }
 
                 img {
                     width: 100%;
                     height: 100%;
-                    max-height: 280px;
+                    max-height: 100%;
                     object-fit: cover;
                     border-radius: var(--img-rad);
-                    overflow: hidden;
+                    overflow: hidden;  
+                    @media screen and (max-width: 1990px) and (min-width: 1900px) {
+                        max-height: 310px;
+                    }                
                 }
                 .background {
                     position: absolute;
@@ -241,6 +253,10 @@
     align-items: center;
     justify-content: center;
     padding: 0 0 2rem;
+
+    @media screen and (max-width: 1990px) and (min-width: 1900px){
+       padding: 3rem 0 1.4rem; 
+    }
  
     .view_more_content {
         display: flex;

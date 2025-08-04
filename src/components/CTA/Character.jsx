@@ -22,7 +22,7 @@ const Character = ({ value }) => {
 
   const offset =
     width > 1000
-      ? (height || 1280) * 0.11
+      ? (height || 1280) * (width>2000 ? 0.10 : 0.16)
       : (height || 1080) * 0.21;
 
 
