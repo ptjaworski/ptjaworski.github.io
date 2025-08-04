@@ -1,27 +1,68 @@
-import React, { useState } from 'react'
+import React, { useState, useEffect, useRef } from 'react';
 import style from './style.module.scss';
 import { Link } from "next-transition-router";
 import clsx from 'clsx';
 
-const index = () => {
-  const [isMenu, setMenu] = useState<boolean>(false);
-  const toggleMenu = () => setMenu((prev) => !prev);
+const Header = () => {
+  const [menuState, setMenuState] = useState<'CLOSED' | 'CLOSING' | 'OPEN'>('CLOSED');
+  const timerRef = useRef<NodeJS.Timeout | null>(null);
+  const ANIMATION_DURATION = 200;
+  
+  // clean up any pending timers when component unmounts
+  useEffect(() => {
+    return () => {
+      if (timerRef.current !== null) {
+        clearTimeout(timerRef.current);
+      }
+    };
+  }, []);
+  
+  const toggleMenu = () => {
+    if (menuState === 'OPEN') {
+      // 1 Start closing animation
+      setMenuState('CLOSING');
+      
+      // 2 Clear any existing timer
+      if (timerRef.current !== null) {
+        clearTimeout(timerRef.current);
+      }
+      
+      // 3 set timer to completely remove menu after animation completes
+      timerRef.current = setTimeout(() => {
+        setMenuState('CLOSED');
+        timerRef.current = null;
+      }, ANIMATION_DURATION);
+    } else {
+      // 1 Open menu immediately
+      setMenuState('OPEN');
+      
+      // 2 Clear any existing timer
+      if (timerRef.current !== null) {
+        clearTimeout(timerRef.current);
+        timerRef.current = null;
+      }
+    }
+  };
 
-  // useEffect(() => {
-  //   const handleScroll = () => {
-  //     setIsScrolled(window.scrollY > 400);
-  //   };
-
-  //   window.addEventListener('scroll', handleScroll);
-  //   return () => {
-  //     window.removeEventListener('scroll', handleScroll);
-  //   };
-  // }, []);
+  
+  const isMenuBtnActive = menuState == 'OPEN';
+  
+  const getHeaderClasses = () => clsx(
+    style.header, 
+    (menuState === 'OPEN' || menuState === 'CLOSING') && style.headerFixZIndex
+  );
+  
+  const getMobileMenuClasses = () => clsx(
+    style.mobile_nav__content,
+      (menuState === 'OPEN' || menuState === 'CLOSING') && style.isOpened,
+      menuState === 'OPEN' && style.animateIn,
+      menuState === 'CLOSING' && style.animateOut
+  );
 
   return (
     <>
       <div className={style.fix_gap} />
-      <div className={clsx(style.header)}>
+      <div className={getHeaderClasses()}>
         <div className={clsx(style.header_content, "content_wrapper")}>
           <Link href="/" className={style.logo}>
             <p className={style.copyright}>©</p>
@@ -40,9 +81,9 @@ const index = () => {
 
           <div className={style.mobile_nav}>
             <button
-              className={clsx(style.mobile_nav__button, "mobile_menu_btn", isMenu && "opened")}
+              className={clsx(style.mobile_nav__button, "mobile_menu_btn", isMenuBtnActive && "opened")}
               onClick={toggleMenu}
-              aria-expanded={isMenu}
+              aria-expanded={isMenuBtnActive}
               aria-label="Main Menu"
             >
               <svg width="45" height="45" viewBox="0 0 100 100">
@@ -57,19 +98,22 @@ const index = () => {
                 />
               </svg>
             </button>
-            <div className={clsx(style.mobile_nav__content, isMenu && style.isOpened)}>
-              <nav className={style.mobile_nav__menu}>
-                <Link href="/">Main Page</Link>
-                <a href="https://github.com/gerwld" target="_blank">Github</a>
-                <Link href="/contact">Contact</Link>
-                <a href="https://www.linkedin.com/in/p-jaworski/" target="_blank">LinkedIn</a>
-              </nav>
-            </div>
+            {/* Only render mobile menu when it's not in 'CLOSED' state */}
+            {menuState !== 'CLOSED' && (
+              <div className={getMobileMenuClasses()}>
+                <nav className={style.mobile_nav__menu} onClick={toggleMenu}>
+                  <Link href="/">Main Page</Link>
+                  <a href="https://github.com/gerwld" target="_blank">Github</a>
+                  <Link href="/contact">Contact</Link>
+                  <a href="https://www.linkedin.com/in/p-jaworski/" target="_blank">LinkedIn</a>
+                </nav>
+              </div>
+            )}
           </div>
         </div>
       </div>
     </>
-  )
-}
+  );
+};
 
-export default index
+export default Header;

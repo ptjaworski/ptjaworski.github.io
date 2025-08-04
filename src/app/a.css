@@ -1,0 +1,31 @@
+@font-face {
+  font-family: 'Display-Main';
+  src: url('/fonts/display_main/Display-Main-Thin.otf') format('opentype');
+  font-weight: 300;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Display-Main';
+  src: url('/fonts/display_main/Display-Main-Light.otf') format('opentype');
+  font-weight: 400;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Display-Main';
+  src: url('/fonts/display_main/Display-Main-Semibold.otf') format('opentype');
+  font-weight: 600;
+  /* font-display: optional; */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Display-Main';
+  src: url('/fonts/display_main/Display-Main-Black.otf') format('opentype');
+  font-weight: 700;
+  font-display: swap;
+  font-style: normal;
+}

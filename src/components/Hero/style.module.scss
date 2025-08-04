@@ -3,7 +3,7 @@
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    padding-top: var(--anim-height);
+    padding-top: calc(var(--anim-height) - 30px);
     height: 74vh;
     height: calc(88vh + var(--hv-height, 60px) - var(--anim-height, 150px));
     min-height: 555px;
@@ -11,6 +11,7 @@
 }
 
 .text {
+    --fw-greeting: "Loader", "Display-Main";
     font-size: 1.28rem;
     font-family: var(--fw-300);
     font-weight: 300;
@@ -20,12 +21,12 @@
         display: block;
         font-size: 3.4rem;
         font-weight: 600;
-        font-family: var(--fw-600);
-        line-height: 1.4rem;
+        font-family: var(--fw-greeting);
+        line-height: 3.4rem;
         margin-bottom: 0.2em;
         span {
             display: inline-block;
-            height: 3.4rem;
+            // height: 3.4rem;
             line-height: 3.4rem;
             position: relative;
         }
@@ -69,6 +70,7 @@
     .text {
         .first_word {
             font-size: 3rem;
+            line-height: 3rem;
         }
         font-size: 1.1rem;
         font-family: var(--fw-400);
@@ -89,6 +91,7 @@
     .text {
         .first_word {
             font-size: 2.6rem;
+            line-height: 2.6rem;
         }
     }
     .text {

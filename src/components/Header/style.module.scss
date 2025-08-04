@@ -8,6 +8,9 @@
     &.scrolled {
         border-bottom: 1px solid rgb(42, 42, 47);
     }
+    &.headerFixZIndex {
+        z-index: 200;
+    }
     .logo{
         display: flex;
         cursor: pointer;
@@ -31,7 +34,7 @@
                 }
                 &:nth-of-type(3){
                     position: absolute;
-                    left: 7.5em;
+                    left: 7.1em;
                     padding-left: 0.3em;
                 }
             }
@@ -84,7 +87,25 @@
 }
 
 .mobile_nav__button {
-    z-index: 101;
+    z-index: 162;
+}
+
+@keyframes animateIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;  
+    }
+}
+
+@keyframes animateOut {
+    0% {
+        opacity: 1;
+    }
+    100% {
+      opacity: 0;  
+    }
 }
 
 
@@ -103,7 +124,7 @@
             width: 100vw;
             height: 0;
             overflow: hidden;
-            z-index: 100;
+            z-index: 161;
             inset: 0;
             background-color: var(--background);
 
@@ -111,6 +132,30 @@
                 height: 100vh;
                 min-height: 400px;
                 padding-top: var(--gap);
+            }
+
+            &.animateIn {
+                // .mobile_nav__menu {
+                //     a {
+                //         // opacity: 0;
+                //         // transform: translate(0px, -50px) scale(0.5);
+                //     }
+                //     @for $i from 1 through 5 {
+                //         a:nth-child(#{$i}) {
+                //         // animation: animateIn 400ms ease forwards;
+                //         animation-delay: #{$i * 0.05}s; 
+                //         }
+                //     }
+                animation: animateIn 0ms ease forwards;
+                // }
+            }
+            &.animateOut {
+                .mobile_nav__menu {
+                    a {
+                        opacity: 0!important;
+                    }
+                }
+                animation: animateOut 200ms ease forwards;
             }
 
             .mobile_nav__menu {
@@ -126,6 +171,7 @@
                     text-transform: uppercase;
                     text-align: center;
                     font-size: 1.78rem;
+                    font-family: "Display-Main", var(--fw-400);
                 }
             } 
         }   

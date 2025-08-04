@@ -63,8 +63,9 @@ const Item: React.FC<Project> = (props) => {
                             <Image 
                             src={img__jpg}
                             width={1000}
-                            quality={95}
+                            // quality={95}
                             alt={t("title")}
+                            unoptimized
                             placeholder='blur'
                             />
                             <div className={style.background}/>

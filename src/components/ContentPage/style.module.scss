@@ -3,13 +3,14 @@
         display: block;
         font-size: 3rem;
         font-weight: 600;
-        font-family: var(--fw-600);
+        font-family: "Display-Main", var(--fw-600);
         line-height: 3rem;
         margin-bottom: 0.4em;
     }
     .desc {
         margin-bottom: 2rem;
-        font-size: 1.2rem;
+        font-size: 1.1rem;
+        color: #787878;
     }
     
 }

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getLocale } from "next-intl/server";
+// import { getLocale } from "next-intl/server";
 import Favicon from '../../../public/favicon.svg';
 
 
@@ -14,7 +14,6 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const locale = await getLocale();
   return (
 
       children

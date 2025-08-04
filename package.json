@@ -4,7 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "next build",
+    "build": "rm -rf .next out && next build && pnpm add-domain",
+    "add-domain": "echo \"pjaworskidev.com\" > out/CNAME && echo \"\" > out/.nojekull",
+    "deploy": "gh-pages -d out -r https://github.com/gerwld/gerwld.github.io.git",
+    "gdeploy": "pnpm run build && pnpm run deploy",
     "start": "next start",
     "lint": "next lint"
   },
@@ -26,6 +29,7 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "gh-pages": "^6.3.0",
     "typescript": "^5"
   }
 }

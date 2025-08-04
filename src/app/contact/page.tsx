@@ -3,7 +3,6 @@ import React, { useEffect } from 'react'
 import Header from '@/components/Header'
 import Footer from "@/components/Footer";
 import ContentPage from "@/components/ContentPage";
-import { useTranslations } from 'next-intl'
 import ContactItem from './ContactItem';
 import style from './style.module.scss';
 import Loader from '@/components/Loader/Loader';
@@ -11,7 +10,7 @@ import { useAnimation } from '@/context/AnimationContext';
 
 
 const page = () => {
-  const t = useTranslations();
+  
   const { setHasAnimated } = useAnimation();
 
   useEffect(() => {

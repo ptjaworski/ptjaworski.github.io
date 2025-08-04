@@ -23,8 +23,8 @@
     }
     p {
         font-size: 2.97rem;
-        font-family: var(--fw-500);
-        font-weight: 500;
+        font-family: "Display-Main", var(--fw-500);
+        font-weight: 600;
     }
     a {
         color: #CECECF;
@@ -90,5 +90,81 @@
           position: absolute;
           opacity: 0.2;
       }
+  }
+}
+
+@media only screen and (max-width: 1200px) {
+  .section p {
+    font-size: 2.87rem;
+  }
+}
+
+@media only screen and (max-width: 1044px) {
+  .section p {
+    font-size: 2.87rem;
+    padding: 0;
+  }
+}
+
+@media only screen and (max-width: 980px) {
+  .section p {
+    font-size: 2.68rem;
+  }
+}
+
+@media only screen and (max-width: 880px) {
+  .section p {
+    font-size: 2.6rem;
+  }
+}
+
+@media only screen and (max-width: 800px) {
+  .section p {
+    font-size: 2.58rem;
+  }
+}
+
+@media only screen and (max-width: 745px) {
+  .section p {
+    font-size: 2.4rem;
+  }
+}
+
+@media only screen and (max-width: 700px) {
+  .section p {
+    font-size: 2.2rem;
+  }
+}
+
+@media only screen and (max-width: 580px) {
+  .section p {
+    font-size: 2.5rem;
+  }
+}
+
+@media only screen and (max-width: 470px) {
+  .section p {
+    font-size: 2.24rem;
+  }
+}
+
+@media only screen and (max-width: 450px) {
+  .section {
+    min-height: 80vh;
+    padding: 1rem 0;
+  }
+
+  .section p {
+    text-align: center;
+    justify-content: center;
+    padding-bottom: 5vh;
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+}
+
+@media only screen and (max-width: 390px) {
+  .section p {
+    font-size: 2.14rem;
   }
 }

@@ -14,7 +14,7 @@ export function TransitionProvider({ children }: Props) {
 
     const enterAnim = (next: () => void) => {
         gsap.timeline()
-        .to(overlay.current, { opacity: 0, duration: 0.3, ease: "power3.inOut", onComplete: () => {
+        .to(overlay.current, { opacity: 0, duration: 0.3, ease: "power3.in", onComplete: () => {
             setIsTransitioning(false); // hides overlay after animation (to reduce GPU usage)
             next();
         } });

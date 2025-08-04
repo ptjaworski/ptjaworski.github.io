@@ -88,8 +88,11 @@ const Index = () => {
 
 
 const ViewMore:FC<{isSticky: boolean}> = ({isSticky}) => {
+  const navToGithub = () => {
+    window.location.href = ("https://github.com/gerwld")
+  }
   return (
-    <section className={clsx(style["view_more"], isSticky && style.isSticky)}>
+    <section onClick={(navToGithub)} className={clsx(style["view_more"], isSticky && style.isSticky)}>
       <div className={style.view_more_content}>
         <p>
           <span>View More On</span>

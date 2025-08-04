@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import "./globals.scss";
+import "./a.css";
 import "./general-sans.css";
-import { getLocale } from "next-intl/server";
-import { NextIntlClientProvider } from "next-intl";
+// import { NextIntlClientProvider } from "next-intl";
 import Favicon from '../../public/favicon.svg';
 import { AnimationProvider } from "@/context/AnimationContext";
 import { TransitionProvider } from "./providers";
+import { NextIntlClientProvider } from "next-intl";
 
 export const metadata: Metadata = {
   title: "Patryk Jaworski – Frontend & Mobile Developer",
@@ -18,11 +19,10 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const locale = await getLocale();
   return (
-    <html lang={locale}>
-      <body>
-        <NextIntlClientProvider>
+    <html lang={"en"} style={{overflow: "hidden"}}>
+      <body style={{overflow: "hidden"}}>
+        <NextIntlClientProvider locale="en">
         <TransitionProvider>
           <AnimationProvider>
             {children}
