@@ -1,13 +1,34 @@
 "use client"
 import { motion, useScroll, useTransform } from 'framer-motion'
-import React, { useRef } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import style from './style.module.scss';
 
 const Character = ({ value }) => {
   const element = useRef(null);
+
+  const [height, setHeight] = useState(0);
+  const [width, setWidth] = useState(0);
+
+  useEffect(() => {
+    const handleResize = () => {
+      setHeight(window?.innerHeight);
+      setWidth(window?.innerWidth);
+    }
+    handleResize();
+    window?.addEventListener('resize', handleResize);
+    return () => window?.removeEventListener('resize', handleResize);
+  }, []);
+
+
+  const offset =
+    width > 1000
+      ? (height || 1280) * 0.11
+      : (height || 1080) * 0.21;
+
+
   const { scrollYProgress } = useScroll({
     target: element,
-    offset: ["start 1", "-0.1 0"]
+    offset: ["start 1", `-${offset}px 0`],
   });
 
   const textContent = React.Children.toArray(value).reduce((acc, node) => {

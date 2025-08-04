@@ -20,14 +20,17 @@ export default async function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang={"en"} style={{overflow: "hidden"}}>
-      <body style={{overflow: "hidden"}}>
+    <html className="darkreader-ignore" lang={"en"}>
+      <head>
+        <meta name="darkreader-lock" />
+      </head>
+      <body>
         <NextIntlClientProvider locale="en">
-        <TransitionProvider>
-          <AnimationProvider>
-            {children}
-          </AnimationProvider>
-        </TransitionProvider>
+          <TransitionProvider>
+            <AnimationProvider>
+              {children}
+            </AnimationProvider>
+          </TransitionProvider>
         </NextIntlClientProvider>
       </body>
     </html>
