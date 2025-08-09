@@ -42,7 +42,7 @@ import {
 import { StaticImageData } from "next/image";
 
 export type Role = "design" | "development" | "documentation";
-export type Colors = "GREEN" | "RED" | "PURPLE" | "BLUE" | "GRAY"
+export type Colors = "GREEN" | "RED" | "PURPLE" | "BLUE" | "GRAY" | "NAVY"
 
 export type Project = {
   id: string
@@ -60,26 +60,40 @@ export type Project = {
 
 
 export const Projects: Project[] = [
+
+    {
+    id: "3aa5099f-23ad-42a7-a545-340365938388",
+    stack: ["Chrome", "Browser Extensions",  "Firefox", "Opera", "i18n", "Background Selection", ],
+    date: "12 Jan 2025",
+    key: "memento-extension",
+    img: memento__img,
+    img__jpg: memento__jpg,
+    source_url: "https://github.com/gerwld/memento-extension/",
+    preview_url: "https://weblxapplications.com/memento/",
+    roles: ["design", "development"],
+    tone: 'BLUE'
+  },
+
   {
     id: "a79e04bc-4bf4-4d23-b23d-c2c8221a6180",
     key: "matro",
-    date: "26.02.2024",
+    date: "26 Feb 2024",
     img: matro__img,
     img__jpg: matro__jpg,
-    stack: ["Open Source", "npmjs", "Web Accessibility", "UIKit", "React"],
+    stack: ["Open Source", "npmjs", "Web Accessibility", "UIKit", "React", "Vector Graphics", "Animations"],
     source_url: "https://github.com/matro-ui/matro-ui",
     preview_url: "https://matro-ui.github.io/docs/intro/",
     github_count: 6,
     roles: ["design", "development"],
-    tone: 'BLUE'
+    tone: 'GRAY'
   },
   {
     id: "sbbetb-l43b8r4b54e3f",
     key: "norithal-wordpress",
-    date: "05.01.2025",
+    date: "05 Jan 2025",
     img: norithal__img,
     img__jpg: norithal__jpg,
-    stack: ["Wordpress", "PHP", "JS", "Gulp", "Post CSS Modules"],
+    stack: ["Wordpress",  "PHP", "JS", "Gulp", "Post CSS Modules", "Dark Mode"],
     source_url: "https://github.com/gerwld/NorithalCV/",
     // preview_url: "https://github.com/gerwld/NorithalCV/",
     roles: ["design", "development"],
@@ -88,10 +102,10 @@ export const Projects: Project[] = [
   {
     id: "6034b3c5-a218-4169-a807-e0684d40213f",
     key: "dohabit-app",
-    date: "14.10.2024",
+    date: "14 Oct 2024",
     img: dohabit__img,
     img__jpg: dohabit__jpg,
-    stack: ["React Native", "iOS", "Android", "Tablet Support", "Graphs", "Animations", "Open Source"],
+    stack: ["React Native", "iOS", "Android", "Graphs", "Tablet Support"],
     source_url: "https://github.com/gerwld/doHabit/",
     preview_url: "https://weblxapplications.com/dohabit/",
     roles: ["design", "development"],
@@ -99,9 +113,9 @@ export const Projects: Project[] = [
   },
   {
     id: "0879fbd9078adfb0a7dfb908",
-    stack: ["Gulp", "JavaScript", "Mobile-first Design", "SVG", "Lotify"],
+    stack: ["Gulp", "JavaScript", "Mobile-first Design", "SVG", "Lotify", "Vector Animations"],
     key: "nolk-mobile-first",
-    date: "21.08.2022",
+    date: "22 Jun 2022",
     img: nolk_template_img,
     img__jpg: nolk_template_img__jpg,
     source_url: "https://github.com/gerwld/nolk-mobile-first/",
@@ -109,22 +123,16 @@ export const Projects: Project[] = [
     roles: ["development"],
     tone: 'GRAY'
   },
-  {
-    id: "3aa5099f-23ad-42a7-a545-340365938388",
-    stack: ["Chrome", "Firefox", "Opera", "Browser Extensions" , "i18n",],
-    date: "12.01.2025",
-    key: "memento-extension",
-    img: memento__img,
-    img__jpg: memento__jpg,
-    source_url: "https://github.com/gerwld/memento-extension/",
-    preview_url: "https://weblxapplications.com/memento/",
-    roles: ["design", "development"],
-    tone: 'GREEN'
-  },
+
+
+
+
+
+
   {
     id: "db64-be4dbf8r8b54e3f",
     key: "gpt-4-cli",
-    date: "14.03.2023",
+    date: "14 Mar 2023",
     img: gpt__img,
     img__jpg: gpt__jpg,
     stack: ["Python", "Selenium", "Pipelines", "Automation"],
@@ -132,7 +140,7 @@ export const Projects: Project[] = [
     // preview_url: "https://github.com/gerwld/gpt4_selenium/",
     github_count: 6,
     roles: ["development", "documentation"],
-    tone: 'PURPLE'
+    tone: 'NAVY'
   },
   // {
   //   id: "db64-betnrwnrt45v4gn",
@@ -143,7 +151,8 @@ export const Projects: Project[] = [
   //   stack: ["Chrome", "MS Egde", "Firefox", "Extension"],
   //   source_url: "https://github.com/chesshelper/lichesshelper/",
   //   preview_url: "https://weblxapplications.com/lc/",
-  //   roles: ["design", "development"]
+  //   roles: ["design", "development"],
+  //   tone: "NAVY"
   // },
   // {
   //   id: "d0c97369-e345-4759-a619-0520d4e58275",
@@ -155,7 +164,8 @@ export const Projects: Project[] = [
   //   source_url: "https://github.com/gerwld/react-native-drag-n-drop-everywhere",
   //   preview_url:
   //     "https://www.npmjs.com/package/react-native-drag-n-drop-everywhere",
-  //   roles: ["design", "development"]
+  //   roles: ["design", "development"],
+  //   tone: "NAVY"
   // },
   // {
   //   id: "8fc7da5b-799a-4415-b0ef-f2633b0e55a6",
@@ -208,10 +218,10 @@ export const Projects: Project[] = [
   {
     id: "dbbetb-e46b8r8b54e3f",
     key: "igp",
-    date: "12.11.2024",
+    date: "12 Nov 2024",
     img: igplus__img,
     img__jpg: igplus__jpg,
-    stack: ["Browser Extensions", "i18n", "Chrome", "MS Egde", "Firefox for Android", "Opera"],
+    stack: ["Browser Extensions", "i18n", "Firefox for Android", "Chrome", "MS Egde",  "Opera"],
     source_url: "https://github.com/gerwld/igplus-extension/",
     preview_url: "https://weblxapplications.com/igp/",
     github_count: 38,
@@ -221,7 +231,7 @@ export const Projects: Project[] = [
   {
     id: "db64-rt46b8r8b543f",
     key: "spotify-extension",
-    date: "23.10.2025",
+    date: "23 Oct 2025",
     img: spoplus__img,
     img__jpg: spoplus__jpg,
     stack: ["Browser Extensions", "i18n", "Customization", "Gulp", "State Management", "Advanced CSS"],

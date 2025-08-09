@@ -14,72 +14,121 @@ const Index = () => {
   const [isStickyMore, setStickyMore] = useState<boolean>(false);
   useEffect(() => {
     const blocks = document.querySelectorAll(".project-item");
-    const scaleFrom = 0.95;
-  
+    const scalePrevious = 0.95;
+    const translateY = (i:number) => (i + 30) * -1;
+
     blocks.forEach((block, index) => {
-      if (index !== 0) {
-        gsap.set(block, { opacity: 1, scale: scaleFrom });
-      }
-  
       ScrollTrigger.create({
         trigger: block,
         start: "top-=400 center-=200",
         end: "top-=600 center+=200",
         scrub: 2,
-        // markers: true,
+
         onEnter: () => {
-          // Fade out all previous blocks
-          blocks.forEach((prevBlock, prevIndex) => {
-            if (prevIndex < index) {
-              gsap.to(prevBlock, { translateY: -10, duration: 1, ease: "power2.out" });
+          blocks.forEach((item, i) => {
+            const isLastVisible = i === blocks.length - 2;
+            const isBefore = i < index;
+            const isFarBefore = i < index - 1;
+
+            if (isLastVisible) {
+              gsap.to(item, { translateY: 0, scale: 1, duration: 0.3, ease: "power2.out" });
+            } else if (isBefore) {
+              gsap.to(item, {
+                translateY: translateY(i),
+                scale: scalePrevious,
+                rotate: -0.2,
+                duration: 0.3,
+                ease: "power2.out"
+              });
+            }
+
+            if (isFarBefore) {
+              const isThirdFromEnd = i === blocks.length - 3;
+              if (isThirdFromEnd) {
+                gsap.fromTo(item,
+                  {
+                    translateY: translateY(i),
+                    scale: scalePrevious,
+                    rotate: -0.2,
+                    opacity: 1,
+                    duration: 0,
+                  },
+                  {
+                    opacity: 0,
+                    duration: 0.5
+                  }
+                );
+              } else {
+                gsap.to(item, { visibility: "hidden", duration: 0.2, ease: "linear" });
+              }
             }
           });
-  
-          // Animate the current block in
-          gsap.to(block, { translateY: 0, opacity: 1, scale: 1, duration: 1, ease: "power2.out" });
 
-          // set more section sticky
+          gsap.to(block, { translateY: 0, scale: 1, duration: 0.3, ease: "power2.out" });
           setStickyMore(true);
         },
+
+        onEnterBack: () => {
+          gsap.to(block, {
+            translateY: 0,
+            scale: 1,
+            rotate: 0,
+            background: "transparent",
+            duration: 0.3,
+            ease: "power2.inOut"
+          });
+        },
+
+        onLeave: () => {
+          gsap.to(block, { translateY: 0, scale: 1, duration: 0.3, ease: "power2.inOut" });
+        },
+
         onLeaveBack: () => {
-          // If not the first block, revert to initial scale
-          if (index !== 0) {
-            gsap.to(block, { translateY: 0, opacity: 1, scale: scaleFrom, duration: 1, ease: "power2.inOut" });
-          }
-          if(index <= 0) 
-            setStickyMore(false);
+          blocks.forEach((item, i) => {
+            if (i === index - 1) {
+              gsap.to(item, {
+                translateY: 0,
+                opacity: 1,
+                scale: 1,
+                rotate: 0,
+                duration: 0.3,
+                ease: "power2.inOut"
+              });
+            }
+
+            if (i === index - 2 && index !== 0) {
+              gsap.to(item, {
+                visibility: "visible",
+                opacity: 1,
+                scale: scalePrevious,
+                translateY: translateY(i),
+                duration: 0
+              });
+
+              if (i === blocks.length - 3) {
+                gsap.fromTo(item, { opacity: 0 }, { opacity: 1, duration: 0.1 });
+              }
+            }
+          });
         },
       });
     });
-  
-    // global ScrollTrigger to reset all when scrolling back to the top
-    ScrollTrigger.create({
-      trigger: blocks[0],
-      start: "top top",
-      onEnterBack: () => {
-        blocks.forEach((block, index) => {
-          if (index !== 0) {
-            gsap.to(block, { scale: scaleFrom, opacity: 1, translateY: 0, duration: 1, ease: "power2.out" });
-          }
-        });
-      }
-    });
-  
+
   }, []);
-  
-  
+
+
 
   return (
     <div>
-      <div className={clsx(style.section, "content_wrapper")}> 
+      <div className={clsx(style.section, "content_wrapper")}>
         <div className={style.header}>
           <SectionTitle title="Latest Projects" desc="Some of the recent projects I've worked on" />
         </div>
-        
+
         {Projects.map((props) => (
-            <Item {...props} key={props.id} />
+          <Item {...props} key={props.id} />
         ))}
-           <div className={clsx(style.item, "project-item")}></div>
+        <div className={clsx(style.item, "project-item")}></div>
       </div>
       <ViewMore isSticky={isStickyMore} />
     </div>
@@ -87,7 +136,7 @@ const Index = () => {
 };
 
 
-const ViewMore:FC<{isSticky: boolean}> = ({isSticky}) => {
+const ViewMore: FC<{ isSticky: boolean }> = ({ isSticky }) => {
   const navToGithub = () => {
     window.location.href = ("https://github.com/gerwld")
   }

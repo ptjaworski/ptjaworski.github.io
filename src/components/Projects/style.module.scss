@@ -13,6 +13,7 @@
 
 
 .item {
+
     --base-inert: max(calc((100vh - 530px)* 0.4), 65px);
     position:sticky;
     display: flex;
@@ -24,24 +25,39 @@
     pointer-events: none;
 
     &.RED .block {
-        --block-bg: #342226;
-        --block-bg-contrast: #60333b;
-        --button-bg: #452334;
-        --button-color: #c98392;
+       --block-bg: #2f1823;
+    --block-bg-contrast: #69374f;
+    --button-bg: #45233e;
+    --button-color: #cd7d95;
+    --stack-bg: #252138;
+    --block-border: #371b29;
     }
 
     &.PURPLE .block {
-         --block-bg: #272138;
-        --block-bg-contrast: #393360;
+        --block-bg: #272138;
+        --block-bg-contrast: #433a62;
         --button-bg: #2e2345;
-        --button-color: #9786cf;
+        --button-color: #abacee;
+        --stack-bg: #252138;
+        --block-border:  #272138;
     }
 
     &.BLUE .block {
         --block-bg: #1d2a3b;
         --block-bg-contrast: #334960;
         --button-bg: #213041;
-        --button-color: #85acce;
+        --button-color: #abc3ee;
+        --stack-bg: #1d2a3b;
+        --block-border:  #1b2737;
+    }
+
+    &.NAVY .block {
+        --block-bg: #1d343b;
+        --block-bg-contrast: #335160;
+        --button-bg: #213441;
+        --button-color: #abe0ee;
+        --stack-bg: #1d2a3b;
+        --block-border:  #1a2a35;
     }
 
     &.GRAY .block {
@@ -49,10 +65,16 @@
         --block-bg-contrast: #48525c;
         --button-bg: #323a43;
         --button-color: #b7c7d3;
+        --stack-bg: #2c323a;
+        --block-border:  #22262b;
     }
+
+    
 }
 
 .block {
+    --border-width: 1.5px;
+    --block-border:#172e28;
     pointer-events: all;
     --block-bg: #1b3730;
     --block-bg-contrast: #295348;
@@ -65,7 +87,6 @@
     position: relative;
 
     .block_dash {
-        background-image: url("/pnoise.jpg");
         background-image: url("/pnoise_dash.png");
         background-repeat: no-repeat;
         background-blend-mode:luminosity;
@@ -73,11 +94,12 @@
         background-position: 100% 100%;
         
         padding: 0.78rem 1rem 1rem;
-        height: 38px;
+        height: 40px;
         width: 300px;
         background-color: var(--block-bg);
         text-align: center;
         color: rgba(255, 255, 255, 0.28);
+        color: var(--block-bg-contrast);
         font-family: var(--fw-500);
         font-weight: 500;
         font-size: 1.28rem;
@@ -87,7 +109,12 @@
         top: 0;
         right: 0;
         pointer-events: none;
-        z-index: -1;
+        z-index: 100;
+   
+        border: var(--border-width) solid var(--block-border);
+        border-bottom: 0px solid var(--block-border)!important;
+        border-left: transparent;
+
         span {
             display: block;
             padding-left: 2.5rem;
@@ -112,6 +139,13 @@
 
         max-height: calc(100vh - var(--base-inert) - 2.2rem - 90px);
         overflow: hidden;
+
+        border: var(--border-width) solid var( --block-border);
+        border-left: transparent;
+        border-bottom: transparent;
+        border-top-width: 0;
+        // border-top: transparent;
+        // border-top: transparent;
 
         .title {
             font-size: 2.5rem;
@@ -209,15 +243,15 @@
                 z-index: 10;
                 width: 50%;
                 height: 25%;
-                max-height: 200px;
+                // max-height: 200px;
                 align-self: center;
-                margin-bottom: 2rem;
+                margin-bottom: 1rem;
                 padding-bottom: 2px;
                 padding-left: 8px;
                 margin-left: 5px;
-                max-height: 290px;
+                // max-height: 290px;
                   @media screen and (max-width: 1990px) and (min-width: 1900px) {
-                        max-height: 320px;
+                        // max-height: 320px;
                     }
 
                 img {
@@ -228,7 +262,7 @@
                     border-radius: var(--img-rad);
                     overflow: hidden;  
                     @media screen and (max-width: 1990px) and (min-width: 1900px) {
-                        max-height: 310px;
+                        // max-height: 310px;
                     }                
                 }
                 .background {
