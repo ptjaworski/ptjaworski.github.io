@@ -13,6 +13,31 @@
     --transition-layer-01:var(--background);
     --transition-layer-02:#3d3d46;
 }
+html {
+  scrollbar-gutter: stable; /* Keeps space for scrollbar even when not needed */
+}
+/* Scroll bar stylings */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 3px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: var(--lightestgrey); 
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #606060; 
+  border-radius: 0px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555; 
+}
+
 
 html {
   overflow-x: hidden;
