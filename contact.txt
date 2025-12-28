@@ -1,13 +1,13 @@
 1:"$Sreact.fragment"
 4:I[8968,[],"ClientPageRoot"]
-5:I[2759,["272","static/chunks/272-f2ffe2196d85cc8f.js","977","static/chunks/app/contact/page-5f1d8e2485a85efb.js"],"default"]
+5:I[2759,["272","static/chunks/272-f2ffe2196d85cc8f.js","977","static/chunks/app/contact/page-63c1ead2d7a2fdd6.js"],"default"]
 8:I[8519,[],"OutletBoundary"]
 b:I[8519,[],"ViewportBoundary"]
 d:I[8519,[],"MetadataBoundary"]
 f:I[7888,[],""]
 :HL["/_next/static/css/2b5d9662aa64e65e.css","style"]
 :HL["/_next/static/css/62a5430450d2e9a3.css","style"]
-0:{"P":null,"b":"-LDMCivw52YlPhawKgCw9","p":"","c":["","contact"],"i":false,"f":[[["",{"children":["contact",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2b5d9662aa64e65e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["contact",["$","$1","c",{"children":[null,"$L3"]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L4",null,{"Component":"$5","searchParams":{},"params":{},"promises":["$@6","$@7"]}],"$undefined",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/62a5430450d2e9a3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L8",null,{"children":["$L9","$La",null]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","nRVgwTwzVlt3uMuKLDRET",{"children":[["$","$Lb",null,{"children":"$Lc"}],null]}],["$","$Ld",null,{"children":"$Le"}]]}],false]],"m":"$undefined","G":["$f","$undefined"],"s":false,"S":true}
+0:{"P":null,"b":"yQiKLXBRrK11lRmrJ7qPc","p":"","c":["","contact"],"i":false,"f":[[["",{"children":["contact",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2b5d9662aa64e65e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],{"children":["contact",["$","$1","c",{"children":[null,"$L3"]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L4",null,{"Component":"$5","searchParams":{},"params":{},"promises":["$@6","$@7"]}],"$undefined",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/62a5430450d2e9a3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L8",null,{"children":["$L9","$La",null]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","KTEfHTS6Fs8F0zCStksDf",{"children":[["$","$Lb",null,{"children":"$Lc"}],null]}],["$","$Ld",null,{"children":"$Le"}]]}],false]],"m":"$undefined","G":["$f","$undefined"],"s":false,"S":true}
 11:I[945,[],""]
 12:I[5077,[],""]
 2:["$","html",null,{"className":"darkreader-ignore","lang":"en","children":[["$","head",null,{"children":["$","meta",null,{"name":"darkreader-lock"}]}],["$","body",null,{"children":"$L10"}]]}]
