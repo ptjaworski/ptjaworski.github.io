@@ -68,7 +68,7 @@ export const Projects: Project[] = [
     key: "memento-extension",
     img: memento__img,
     img__jpg: memento__jpg,
-    source_url: "https://github.com/gerwld/memento-extension/",
+    source_url: "https://github.com/ptjaworski/memento-extension/",
     preview_url: "https://weblxapplications.com/memento/",
     roles: ["design", "development"],
     tone: 'BLUE'
@@ -94,8 +94,8 @@ export const Projects: Project[] = [
     img: norithal__img,
     img__jpg: norithal__jpg,
     stack: ["Wordpress",  "PHP", "JS", "Gulp", "Post CSS Modules", "Dark Mode"],
-    source_url: "https://github.com/gerwld/NorithalCV/",
-    // preview_url: "https://github.com/gerwld/NorithalCV/",
+    source_url: "https://github.com/ptjaworski/NorithalCV/",
+    // preview_url: "https://github.com/ptjaworski/NorithalCV/",
     roles: ["design", "development"],
     tone: 'GREEN'
   },
@@ -106,7 +106,7 @@ export const Projects: Project[] = [
     img: dohabit__img,
     img__jpg: dohabit__jpg,
     stack: ["React Native", "iOS", "Android", "Graphs", "Tablet Support"],
-    source_url: "https://github.com/gerwld/doHabit/",
+    source_url: "https://github.com/ptjaworski/doHabit/",
     preview_url: "https://weblxapplications.com/dohabit/",
     roles: ["design", "development"],
     tone: 'BLUE'
@@ -118,7 +118,7 @@ export const Projects: Project[] = [
     date: "22 Jun 2022",
     img: nolk_template_img,
     img__jpg: nolk_template_img__jpg,
-    source_url: "https://github.com/gerwld/nolk-mobile-first/",
+    source_url: "https://github.com/ptjaworski/nolk-mobile-first/",
     preview_url: "/nolk-mobile-first/",
     roles: ["development"],
     tone: 'GRAY'
@@ -136,8 +136,8 @@ export const Projects: Project[] = [
     img: gpt__img,
     img__jpg: gpt__jpg,
     stack: ["Python", "Selenium", "Pipelines", "Automation"],
-    source_url: "https://github.com/gerwld/gpt4_selenium/",
-    // preview_url: "https://github.com/gerwld/gpt4_selenium/",
+    source_url: "https://github.com/ptjaworski/gpt4_selenium/",
+    // preview_url: "https://github.com/ptjaworski/gpt4_selenium/",
     github_count: 6,
     roles: ["development", "documentation"],
     tone: 'NAVY'
@@ -161,7 +161,7 @@ export const Projects: Project[] = [
   //   img: draglist__img,
   //   img__jpg: draglist__jpg,
   //   stack: ["React Native", "iOS", "Android", "Web", "npmjs"],
-  //   source_url: "https://github.com/gerwld/react-native-drag-n-drop-everywhere",
+  //   source_url: "https://github.com/ptjaworski/react-native-drag-n-drop-everywhere",
   //   preview_url:
   //     "https://www.npmjs.com/package/react-native-drag-n-drop-everywhere",
   //   roles: ["design", "development"],
@@ -174,8 +174,8 @@ export const Projects: Project[] = [
   //   img: gwarda__img,
   //   img__jpg: gwarda__jpg,
   //   stack: ["Amazon", "Research", "Chrome", "Firefox"],
-  //   source_url: "https://github.com/gerwld/gwardaapp_amazon",
-  //   preview_url: "https://github.com/gerwld/gwardaapp_amazon",
+  //   source_url: "https://github.com/ptjaworski/gwardaapp_amazon",
+  //   preview_url: "https://github.com/ptjaworski/gwardaapp_amazon",
   //   roles: ["design", "development"],
   //   tone: 'GRAY'
   // },
@@ -187,7 +187,7 @@ export const Projects: Project[] = [
   //   img: music_app_img,
   //   img__jpg: music_app_img__jpg,
   //   stack: ["AudioSession API", "React", "RWD"],
-  //   source_url: "https://github.com/gerwld/music-app",
+  //   source_url: "https://github.com/ptjaworski/music-app",
   //   preview_url: "/music-app/",
   //   roles: ["design", "development"]
   // },
@@ -198,7 +198,7 @@ export const Projects: Project[] = [
   //   img: docu__img,
   //   img__jpg: docu__jpg,
   //   stack: ["webpack", "React", "npmjs"],
-  //   source_url: "https://github.com/gerwld/docusaurus-plugin-fix-react",
+  //   source_url: "https://github.com/ptjaworski/docusaurus-plugin-fix-react",
   //   preview_url:
   //     "https://www.npmjs.com/package/docusaurus-plugin-fix-react",
   //   roles: ["design", "development"]
@@ -210,8 +210,8 @@ export const Projects: Project[] = [
   //   img: gallery__img,
   //   img__jpg: gallery__jpg,
   //   stack: ["JavaScript", "CSS", "Parallax"],
-  //   source_url: "https://github.com/gerwld/parallax-gallery/",
-  //   preview_url: "https://codepen.io/gerwld/pen/poxyvrg/",
+  //   source_url: "https://github.com/ptjaworski/parallax-gallery/",
+  //   preview_url: "https://codepen.io/ptjaworski/pen/poxyvrg/",
   //   roles: ["design", "development"],
   //   tone: 'GRAY'
   // },
@@ -222,7 +222,7 @@ export const Projects: Project[] = [
     img: igplus__img,
     img__jpg: igplus__jpg,
     stack: ["Browser Extensions", "i18n", "Firefox for Android", "Chrome", "MS Egde",  "Opera"],
-    source_url: "https://github.com/gerwld/igplus-extension/",
+    source_url: "https://github.com/ptjaworski/igplus-extension/",
     preview_url: "https://weblxapplications.com/igp/",
     github_count: 38,
     roles: ["design", "development"],
@@ -235,7 +235,7 @@ export const Projects: Project[] = [
     img: spoplus__img,
     img__jpg: spoplus__jpg,
     stack: ["Browser Extensions", "i18n", "Customization", "Gulp", "State Management", "Advanced CSS"],
-    source_url: "https://github.com/gerwld/spoplus-extension/",
+    source_url: "https://github.com/ptjaworski/spoplus-extension/",
     preview_url: "https://weblxapplications.com/sp/",
     roles: ["design", "development"],
     github_count: 14,
@@ -258,7 +258,7 @@ export const Projects: Project[] = [
   //   date: "27.06.2022",
   //   img: training_app__img,
   //   img__jpg: training_app__jpg,
-  //   source_url: "https://github.com/gerwld/training-peaks/",
+  //   source_url: "https://github.com/ptjaworski/training-peaks/",
   //   roles: ["design", "development"]
   // },
   // {
@@ -279,7 +279,7 @@ export const Projects: Project[] = [
   //   img: anydo_clone_img,
   //   img__jpg: anydo_clone_img__jpg,
   //   stack: ["JWT Auth", "RWD"],
-  //   source_url: "https://github.com/gerwld/anydo",
+  //   source_url: "https://github.com/ptjaworski/anydo",
   //   preview_url: "/anydo/",
   //   roles: ["design", "development"]
   // },
@@ -289,7 +289,7 @@ export const Projects: Project[] = [
   //   date: "16.08.2023",
   //   img: chessgame__img,
   //   img__jpg: chessgame__jpg,
-  //   source_url: "https://github.com/gerwld/chess_game/",
+  //   source_url: "https://github.com/ptjaworski/chess_game/",
   //   preview_url: "/chess_game/",
   //   roles: ["design", "development"]
   // },
@@ -298,7 +298,7 @@ export const Projects: Project[] = [
   //   date: "02.07.2021",
   //   img: twitter_clone_img,
   //   img__jpg: twitter_clone_img__jpg,
-  //   source_url: "https://github.com/gerwld/reactTS-twitter",
+  //   source_url: "https://github.com/ptjaworski/reactTS-twitter",
   //   preview_url: null,
   // roles: ["design", "development"] 
   // },

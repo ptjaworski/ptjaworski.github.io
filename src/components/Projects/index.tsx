@@ -138,7 +138,7 @@ const Index = () => {
 
 const ViewMore: FC<{ isSticky: boolean }> = ({ isSticky }) => {
   const navToGithub = () => {
-    window.location.href = ("https://github.com/gerwld")
+    window.location.href = ("https://github.com/ptjaworski")
   }
   return (
     <section onClick={(navToGithub)} className={clsx(style["view_more"], isSticky && style.isSticky)}>
@@ -153,7 +153,7 @@ const ViewMore: FC<{ isSticky: boolean }> = ({ isSticky }) => {
           </svg>
           <span>Github</span>
         </p>
-        <a href="https://github.com/gerwld" target="_blank">
+        <a href="https://github.com/ptjaworski" target="_blank">
           <span>more</span>
           <svg width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M1.08301 1L8.08301 8L1.08301 15" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />

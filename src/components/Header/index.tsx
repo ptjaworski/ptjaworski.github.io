@@ -74,7 +74,7 @@ const Header = () => {
           </Link>
 
           <nav className={style.desktop_nav}>
-            <a href="https://github.com/gerwld" target="_blank">Github</a>
+            <a href="https://github.com/ptjaworski" target="_blank">Github</a>
             <Link href="/contact">Contact</Link>
             <a href="https://www.linkedin.com/in/p-jaworski/" target="_blank">LinkedIn</a>
           </nav>
@@ -103,7 +103,7 @@ const Header = () => {
               <div className={getMobileMenuClasses()}>
                 <nav className={style.mobile_nav__menu} onClick={toggleMenu}>
                   <Link href="/">Main Page</Link>
-                  <a href="https://github.com/gerwld" target="_blank">Github</a>
+                  <a href="https://github.com/ptjaworski" target="_blank">Github</a>
                   <Link href="/contact">Contact</Link>
                   <a href="https://www.linkedin.com/in/p-jaworski/" target="_blank">LinkedIn</a>
                 </nav>

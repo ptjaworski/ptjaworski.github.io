@@ -39,7 +39,7 @@ const Index = () => {
           Patryk Jaworski
         </span>
         <nav className={style.nav}>
-          <a href="https://github.com/gerwld" target="_blank" rel="noopener noreferrer">Github</a>
+          <a href="https://github.com/ptjaworski" target="_blank" rel="noopener noreferrer">Github</a>
           <a href="https://www.linkedin.com/in/p-jaworski/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </nav>
       </footer>
